@@ -11,7 +11,7 @@ for package in gen-A gen-B gen-C run-A run-B run-C typed-C; do
 done
 cp /inputs/stripe-spec3.json evidence/stripe-spec3.json
 printf '%s  %s\n' 7cff4cc46d0654101a36a3302f7544640f5f73e4f3cad6f264f0e23c19fa1776 evidence/stripe-spec3.json | sha256sum --check
-cp /inputs/{measure.php,call.php,use-runtime.sh} harness/
+cp /inputs/{measure.php,call.php,call-list.php,use-runtime.sh} harness/
 sed -i 's/\r$//' harness/use-runtime.sh
 for file in harness/*.php; do php -l "$file"; done
 
