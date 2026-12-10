@@ -16,3 +16,17 @@ Dos series de 60 bloques por operación, tres variantes y dos modos de OPcache p
 La regresión con 50 clientes se repitió en ambos modos de caché. El tiempo total desde el lanzamiento hasta el primer resultado de esa operación tuvo intervalos que incluyeron cero en las cuatro comparaciones C frente a B. El experimento cuantifica el efecto de la integración completa en esas operaciones. La contribución de cada cambio al coste de las listas queda pendiente de perfilado. [Un cliente, serie 1](series-1/SUMMARY.md) · [Un cliente, serie 2](series-2/SUMMARY.md) · [50 clientes, serie 1](list/series-1/SUMMARY.md) · [50 clientes, serie 2](list/series-2/SUMMARY.md)
 
 [Reproducción](../../stripe-integration/README.md).
+
+## Repetición desde el repositorio separado
+
+La receta reconstruyó las tres instalaciones con los lockfiles conservados y confirmó el mismo número de archivos y bytes generados. Los commits públicos de las ramas candidatas tienen el mismo contenido ejecutable que los merges locales. Se repitieron ambos escenarios con 1.440 procesos nuevos y el mismo preflight.
+
+| Métrica de C frente a B | Serie 1 | Serie 2 |
+| --- | ---: | ---: |
+| Un cliente, primera llamada sin OPcache | −2,8 % [−3,6 %, −2,3 %] | −2,8 % [−3,6 %, −1,5 %] |
+| 50 clientes, llamadas posteriores sin OPcache | +8,3 % [+5,6 %, +10,0 %] | +4,9 % [+3,3 %, +7,6 %] |
+| 50 clientes, llamadas posteriores con caché de ficheros | +8,4 % [+6,6 %, +9,7 %] | +5,3 % [+3,7 %, +7,1 %] |
+
+Para la lista, esto equivale a unos 7–12 microsegundos adicionales por llamada en la repetición. La primera llamada de ese escenario y el tiempo total hasta el primer resultado tuvieron intervalos que incluyeron cero en todas las comparaciones C frente a B. Los tiempos se refieren a ejecución local con transporte simulado.
+
+[Un cliente, serie 1](replay/single/series-1/SUMMARY.md) · [Un cliente, serie 2](replay/single/series-2/SUMMARY.md) · [Lista de 50, serie 1](replay/list/series-1/SUMMARY.md) · [Lista de 50, serie 2](replay/list/series-2/SUMMARY.md) · [Revisiones](replay/revisions.txt)
