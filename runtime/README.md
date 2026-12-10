@@ -29,3 +29,17 @@ php runtime/audit/bench-cold.php ours
 - `audit/bench-summary.php`, `audit/bench-cold-summary.py`, `audit/profile-top.py` and `audit/measure.py` summarize JSONL measurements, Xdebug output or generated PHP size.
 - `audit/scenarios.php` compares behavior with mocked HTTP for the historical accounts audit. `audit/count.php` is an archived diagnostic for a runtime instrumented with `DTO::$counts`.
 - `audit/specs/` holds the historical inputs. The Casafari and public API Actions use the source contracts selected by their workflows.
+
+## Historical generated-code comparison
+
+The results using OpenAPI Generator 7.10.0 are in the [runtime audit](https://github.com/sdk-generator/sdk-runtime/blob/main/docs/AUDIT.md). Use the original SDK Generator revision listed there for the historical scenario classes. For the Accounts contract, prepare both SDKs and run the original measurements from this repository.
+
+```bash
+java -jar openapi-generator-cli-7.10.0.jar generate -g php -i runtime/audit/specs/accounts-openapi30.json -o out/oag-accounts-openapi30 --skip-validate-spec
+# our generator, same spec, into out/ours-accounts-openapi30 (see sdk-generator docs)
+python3 runtime/audit/measure.py out/oag-accounts-openapi30 out/ours-accounts-openapi30
+AUDIT_AUTOLOAD=… AUDIT_OUT=out php runtime/audit/scenarios.php   # identical user scenarios, mocked HTTP
+AUDIT_AUTOLOAD=… AUDIT_OUT=out php runtime/audit/bench.php ours   # and: oag
+```
+
+The measurement script strips comments before counting PHP code. Repeated lines are counted within each generated SDK.
