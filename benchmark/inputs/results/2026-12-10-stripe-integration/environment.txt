@@ -1,0 +1,7 @@
+PHP 8.4.28 (cli) (built: Nov 24 2026 04:23:07) (NTS)
+Copyright (c) The PHP Group
+Built by https://github.com/docker-library/php
+Zend Engine v4.4.28, Copyright (c) Zend Technologies
+    with Zend OPcache v8.4.28, Copyright (c), by Zend Technologies
+Composer version 2.11.2 2026-11-10 10:09:37
+Linux 213ac00444ab 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux

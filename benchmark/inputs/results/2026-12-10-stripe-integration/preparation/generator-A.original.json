@@ -1,0 +1,60 @@
+{
+    "name": "sdk-generator/sdk-generator",
+    "description": "Contract-driven PHP SDK generator, built around a small reusable runtime.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "composer-runtime-api": "^2.2",
+        "sdk-generator/sdk-runtime": "^2.0.0",
+        "ext-intl": "*",
+        "friendsofphp/php-cs-fixer": "^3.95",
+        "php": "^8.4",
+        "symfony/yaml": "^7.2"
+    },
+    "replace": {
+        "dmorenof/sdk-generator": "self.version"
+    },
+    "autoload": {
+        "psr-4": {
+            "SDKGenerator\\Generator\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SDKGenerator\\Generator\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "scripts": {
+        "validate": "@composer validate --strict --no-check-lock"
+    },
+    "keywords": [
+        "sdk",
+        "generator",
+        "php",
+        "api-client",
+        "openapi"
+    ],
+    "homepage": "https://github.com/sdk-generator/sdk-generator",
+    "authors": [
+        {
+            "name": "David Moreno Falero",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/sdk-generator/sdk-generator/issues",
+        "source": "https://github.com/sdk-generator/sdk-generator"
+    },
+    "require-dev": {
+        "guzzlehttp/guzzle": "^7.9",
+        "phpstan/phpstan": "^2",
+        "phpunit/phpunit": "^11.5",
+        "psr/http-client": "^1.0"
+    },
+    "bin": [
+        "bin/generate-sdk.php"
+    ]
+}

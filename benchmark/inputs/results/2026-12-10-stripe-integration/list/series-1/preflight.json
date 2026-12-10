@@ -1,0 +1,1313 @@
+{
+    "A": {
+        "composer_ns": 439978,
+        "mock_ns": 1676534,
+        "client_ns": 652365,
+        "first_ns": 4019256,
+        "second_ns": 234666,
+        "warm_ns": 15242423,
+        "warm_calls": 100,
+        "client_retained_bytes": 180696,
+        "first_retained_bytes": 1356552,
+        "peak_php_bytes": 3053456,
+        "peak_php_allocated_bytes": 4194304,
+        "max_rss_kib": 32192,
+        "included_files": {
+            "composer": 11,
+            "mock": 22,
+            "client": 32,
+            "first": 80,
+            "second": 80,
+            "warm": 80
+        },
+        "request": {
+            "method": "GET",
+            "uri": "https://api.stripe.test/v1/customers?limit=50",
+            "protocol": "1.1",
+            "headers": {
+                "accept": [
+                    "application/json"
+                ],
+                "authorization": [
+                    "Bearer sk_test_x"
+                ],
+                "host": [
+                    "api.stripe.test"
+                ],
+                "user-agent": [
+                    "GuzzleHttp/7"
+                ]
+            },
+            "body": ""
+        },
+        "hydrated": {
+            "rows": [
+                [
+                    "cus_1",
+                    "client1@example.test",
+                    "Customer 1",
+                    false
+                ],
+                [
+                    "cus_2",
+                    "client2@example.test",
+                    "Customer 2",
+                    false
+                ],
+                [
+                    "cus_3",
+                    "client3@example.test",
+                    "Customer 3",
+                    false
+                ],
+                [
+                    "cus_4",
+                    "client4@example.test",
+                    "Customer 4",
+                    false
+                ],
+                [
+                    "cus_5",
+                    "client5@example.test",
+                    "Customer 5",
+                    false
+                ],
+                [
+                    "cus_6",
+                    "client6@example.test",
+                    "Customer 6",
+                    false
+                ],
+                [
+                    "cus_7",
+                    "client7@example.test",
+                    "Customer 7",
+                    false
+                ],
+                [
+                    "cus_8",
+                    "client8@example.test",
+                    "Customer 8",
+                    false
+                ],
+                [
+                    "cus_9",
+                    "client9@example.test",
+                    "Customer 9",
+                    false
+                ],
+                [
+                    "cus_10",
+                    "client10@example.test",
+                    "Customer 10",
+                    false
+                ],
+                [
+                    "cus_11",
+                    "client11@example.test",
+                    "Customer 11",
+                    false
+                ],
+                [
+                    "cus_12",
+                    "client12@example.test",
+                    "Customer 12",
+                    false
+                ],
+                [
+                    "cus_13",
+                    "client13@example.test",
+                    "Customer 13",
+                    false
+                ],
+                [
+                    "cus_14",
+                    "client14@example.test",
+                    "Customer 14",
+                    false
+                ],
+                [
+                    "cus_15",
+                    "client15@example.test",
+                    "Customer 15",
+                    false
+                ],
+                [
+                    "cus_16",
+                    "client16@example.test",
+                    "Customer 16",
+                    false
+                ],
+                [
+                    "cus_17",
+                    "client17@example.test",
+                    "Customer 17",
+                    false
+                ],
+                [
+                    "cus_18",
+                    "client18@example.test",
+                    "Customer 18",
+                    false
+                ],
+                [
+                    "cus_19",
+                    "client19@example.test",
+                    "Customer 19",
+                    false
+                ],
+                [
+                    "cus_20",
+                    "client20@example.test",
+                    "Customer 20",
+                    false
+                ],
+                [
+                    "cus_21",
+                    "client21@example.test",
+                    "Customer 21",
+                    false
+                ],
+                [
+                    "cus_22",
+                    "client22@example.test",
+                    "Customer 22",
+                    false
+                ],
+                [
+                    "cus_23",
+                    "client23@example.test",
+                    "Customer 23",
+                    false
+                ],
+                [
+                    "cus_24",
+                    "client24@example.test",
+                    "Customer 24",
+                    false
+                ],
+                [
+                    "cus_25",
+                    "client25@example.test",
+                    "Customer 25",
+                    false
+                ],
+                [
+                    "cus_26",
+                    "client26@example.test",
+                    "Customer 26",
+                    false
+                ],
+                [
+                    "cus_27",
+                    "client27@example.test",
+                    "Customer 27",
+                    false
+                ],
+                [
+                    "cus_28",
+                    "client28@example.test",
+                    "Customer 28",
+                    false
+                ],
+                [
+                    "cus_29",
+                    "client29@example.test",
+                    "Customer 29",
+                    false
+                ],
+                [
+                    "cus_30",
+                    "client30@example.test",
+                    "Customer 30",
+                    false
+                ],
+                [
+                    "cus_31",
+                    "client31@example.test",
+                    "Customer 31",
+                    false
+                ],
+                [
+                    "cus_32",
+                    "client32@example.test",
+                    "Customer 32",
+                    false
+                ],
+                [
+                    "cus_33",
+                    "client33@example.test",
+                    "Customer 33",
+                    false
+                ],
+                [
+                    "cus_34",
+                    "client34@example.test",
+                    "Customer 34",
+                    false
+                ],
+                [
+                    "cus_35",
+                    "client35@example.test",
+                    "Customer 35",
+                    false
+                ],
+                [
+                    "cus_36",
+                    "client36@example.test",
+                    "Customer 36",
+                    false
+                ],
+                [
+                    "cus_37",
+                    "client37@example.test",
+                    "Customer 37",
+                    false
+                ],
+                [
+                    "cus_38",
+                    "client38@example.test",
+                    "Customer 38",
+                    false
+                ],
+                [
+                    "cus_39",
+                    "client39@example.test",
+                    "Customer 39",
+                    false
+                ],
+                [
+                    "cus_40",
+                    "client40@example.test",
+                    "Customer 40",
+                    false
+                ],
+                [
+                    "cus_41",
+                    "client41@example.test",
+                    "Customer 41",
+                    false
+                ],
+                [
+                    "cus_42",
+                    "client42@example.test",
+                    "Customer 42",
+                    false
+                ],
+                [
+                    "cus_43",
+                    "client43@example.test",
+                    "Customer 43",
+                    false
+                ],
+                [
+                    "cus_44",
+                    "client44@example.test",
+                    "Customer 44",
+                    false
+                ],
+                [
+                    "cus_45",
+                    "client45@example.test",
+                    "Customer 45",
+                    false
+                ],
+                [
+                    "cus_46",
+                    "client46@example.test",
+                    "Customer 46",
+                    false
+                ],
+                [
+                    "cus_47",
+                    "client47@example.test",
+                    "Customer 47",
+                    false
+                ],
+                [
+                    "cus_48",
+                    "client48@example.test",
+                    "Customer 48",
+                    false
+                ],
+                [
+                    "cus_49",
+                    "client49@example.test",
+                    "Customer 49",
+                    false
+                ],
+                [
+                    "cus_50",
+                    "client50@example.test",
+                    "Customer 50",
+                    false
+                ]
+            ],
+            "url": "/v1/customers"
+        },
+        "fixture_sha256": "ebcfb3c99f127f0d25c811537fe3b03e6d4d1afcfe34acd568b594fc862bacce",
+        "files": [
+            "/measure/harness/call.php",
+            "/bench/sdk/A/vendor/autoload.php",
+            "/bench/sdk/A/vendor/composer/autoload_real.php",
+            "/bench/sdk/A/vendor/composer/platform_check.php",
+            "/bench/sdk/A/vendor/composer/ClassLoader.php",
+            "/bench/sdk/A/vendor/composer/autoload_static.php",
+            "/bench/sdk/A/vendor/symfony/deprecation-contracts/function.php",
+            "/bench/sdk/A/vendor/symfony/polyfill-php80/bootstrap.php",
+            "/bench/sdk/A/vendor/ralouphie/getallheaders/src/getallheaders.php",
+            "/bench/sdk/A/vendor/guzzlehttp/guzzle/src/functions_include.php",
+            "/bench/sdk/A/vendor/guzzlehttp/guzzle/src/functions.php",
+            "/bench/sdk/A/vendor/guzzlehttp/guzzle/src/Client.php",
+            "/bench/sdk/A/vendor/guzzlehttp/guzzle/src/ClientTrait.php",
+            "/bench/sdk/A/vendor/guzzlehttp/guzzle/src/ClientInterface.php",
+            "/bench/sdk/A/vendor/psr/http-client/src/ClientInterface.php",
+            "/bench/sdk/A/vendor/guzzlehttp/guzzle/src/HandlerStack.php",
+            "/bench/sdk/A/vendor/guzzlehttp/guzzle/src/Middleware.php",
+            "/bench/sdk/A/vendor/guzzlehttp/guzzle/src/Multiplexing.php",
+            "/bench/sdk/A/vendor/guzzlehttp/guzzle/src/Handler/CurlShareHandleState.php",
+            "/bench/sdk/A/vendor/guzzlehttp/guzzle/src/TransportSharing.php",
+            "/bench/sdk/A/vendor/guzzlehttp/guzzle/src/RedirectMiddleware.php",
+            "/bench/sdk/A/vendor/guzzlehttp/guzzle/src/Utils.php",
+            "/bench/sdk/A/src/Configuration.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Configuration.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Security/SecurityCredentials.php",
+            "/bench/sdk/A/src/Client.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/ApiClient.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Execution/ServerSelection.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Transport/Psr18Transport.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Transport/TransportInterface.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Transport/Psr18Options.php",
+            "/bench/sdk/A/src/Resources/V1/Customers.php",
+            "/bench/sdk/A/src/GetParams/V1/Customers.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/DTO.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Hydrator.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/AdditionalPropertyStore.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Operation.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Execution/InputBuilder.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/RequestInput.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Execution/RequestBuilder.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Execution/RequestParameters.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Execution/OperationPlan.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Execution/RequestBody.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/MediaType.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Execution/ResponseDecoder.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Execution/PreparedRequest.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Security/SecurityApplier.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Security/AppliedSecurity.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/QuerySerializer.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/ParameterValues.php",
+            "/bench/sdk/A/vendor/guzzlehttp/psr7/src/Query.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/CookieHeader.php",
+            "/bench/sdk/A/vendor/guzzlehttp/psr7/src/Request.php",
+            "/bench/sdk/A/vendor/guzzlehttp/psr7/src/MessageTrait.php",
+            "/bench/sdk/A/vendor/psr/http-message/src/RequestInterface.php",
+            "/bench/sdk/A/vendor/psr/http-message/src/MessageInterface.php",
+            "/bench/sdk/A/vendor/guzzlehttp/psr7/src/Uri.php",
+            "/bench/sdk/A/vendor/psr/http-message/src/UriInterface.php",
+            "/bench/sdk/A/vendor/guzzlehttp/psr7/src/Utils.php",
+            "/bench/sdk/A/vendor/guzzlehttp/psr7/src/Rfc3986.php",
+            "/bench/sdk/A/vendor/guzzlehttp/psr7/src/Stream.php",
+            "/bench/sdk/A/vendor/psr/http-message/src/StreamInterface.php",
+            "/bench/sdk/A/vendor/guzzlehttp/guzzle/src/RequestOptions.php",
+            "/bench/sdk/A/vendor/guzzlehttp/promises/src/Create.php",
+            "/bench/sdk/A/vendor/guzzlehttp/guzzle/src/PrepareBodyMiddleware.php",
+            "/bench/sdk/A/vendor/guzzlehttp/psr7/src/Response.php",
+            "/bench/sdk/A/vendor/psr/http-message/src/ResponseInterface.php",
+            "/bench/sdk/A/vendor/guzzlehttp/promises/src/FulfilledPromise.php",
+            "/bench/sdk/A/vendor/guzzlehttp/promises/src/PromiseInterface.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Transport/HttpResponse.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/JsonHydrator.php",
+            "/bench/sdk/A/src/Responses/V1/Customers/GetStatus200.php",
+            "/bench/sdk/A/src/Enums/V1/Customers/GetStatus200/GetStatus200ObjectEnum.php",
+            "/bench/sdk/A/src/Collections/V1/Customers/GetStatus200/GetStatus200DataCollection.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/TypedArray.php",
+            "/bench/sdk/A/vendor/sdk-generator/typed-array/src/TypedArray.php",
+            "/bench/sdk/A/src/DTOs/Customer.php",
+            "/bench/sdk/A/src/Enums/Customer/ObjectEnum.php",
+            "/bench/sdk/A/src/DTOs/Customer/MetadataMap.php",
+            "/bench/sdk/A/vendor/sdk-generator/sdk-runtime/src/Map.php"
+        ],
+        "process_entry_ns": 9074422,
+        "process_to_first_ns": 15873436,
+        "whole_process_ns": 33858521,
+        "cached_php_files": 80,
+        "cache_missing_paths": []
+    },
+    "B": {
+        "composer_ns": 460035,
+        "mock_ns": 1499992,
+        "client_ns": 631796,
+        "first_ns": 4513983,
+        "second_ns": 222577,
+        "warm_ns": 14700186,
+        "warm_calls": 100,
+        "client_retained_bytes": 175144,
+        "first_retained_bytes": 1388728,
+        "peak_php_bytes": 3079704,
+        "peak_php_allocated_bytes": 4194304,
+        "max_rss_kib": 32060,
+        "included_files": {
+            "composer": 11,
+            "mock": 22,
+            "client": 32,
+            "first": 84,
+            "second": 84,
+            "warm": 84
+        },
+        "request": {
+            "method": "GET",
+            "uri": "https://api.stripe.test/v1/customers?limit=50",
+            "protocol": "1.1",
+            "headers": {
+                "accept": [
+                    "application/json"
+                ],
+                "authorization": [
+                    "Bearer sk_test_x"
+                ],
+                "host": [
+                    "api.stripe.test"
+                ],
+                "user-agent": [
+                    "GuzzleHttp/7"
+                ]
+            },
+            "body": ""
+        },
+        "hydrated": {
+            "rows": [
+                [
+                    "cus_1",
+                    "client1@example.test",
+                    "Customer 1",
+                    false
+                ],
+                [
+                    "cus_2",
+                    "client2@example.test",
+                    "Customer 2",
+                    false
+                ],
+                [
+                    "cus_3",
+                    "client3@example.test",
+                    "Customer 3",
+                    false
+                ],
+                [
+                    "cus_4",
+                    "client4@example.test",
+                    "Customer 4",
+                    false
+                ],
+                [
+                    "cus_5",
+                    "client5@example.test",
+                    "Customer 5",
+                    false
+                ],
+                [
+                    "cus_6",
+                    "client6@example.test",
+                    "Customer 6",
+                    false
+                ],
+                [
+                    "cus_7",
+                    "client7@example.test",
+                    "Customer 7",
+                    false
+                ],
+                [
+                    "cus_8",
+                    "client8@example.test",
+                    "Customer 8",
+                    false
+                ],
+                [
+                    "cus_9",
+                    "client9@example.test",
+                    "Customer 9",
+                    false
+                ],
+                [
+                    "cus_10",
+                    "client10@example.test",
+                    "Customer 10",
+                    false
+                ],
+                [
+                    "cus_11",
+                    "client11@example.test",
+                    "Customer 11",
+                    false
+                ],
+                [
+                    "cus_12",
+                    "client12@example.test",
+                    "Customer 12",
+                    false
+                ],
+                [
+                    "cus_13",
+                    "client13@example.test",
+                    "Customer 13",
+                    false
+                ],
+                [
+                    "cus_14",
+                    "client14@example.test",
+                    "Customer 14",
+                    false
+                ],
+                [
+                    "cus_15",
+                    "client15@example.test",
+                    "Customer 15",
+                    false
+                ],
+                [
+                    "cus_16",
+                    "client16@example.test",
+                    "Customer 16",
+                    false
+                ],
+                [
+                    "cus_17",
+                    "client17@example.test",
+                    "Customer 17",
+                    false
+                ],
+                [
+                    "cus_18",
+                    "client18@example.test",
+                    "Customer 18",
+                    false
+                ],
+                [
+                    "cus_19",
+                    "client19@example.test",
+                    "Customer 19",
+                    false
+                ],
+                [
+                    "cus_20",
+                    "client20@example.test",
+                    "Customer 20",
+                    false
+                ],
+                [
+                    "cus_21",
+                    "client21@example.test",
+                    "Customer 21",
+                    false
+                ],
+                [
+                    "cus_22",
+                    "client22@example.test",
+                    "Customer 22",
+                    false
+                ],
+                [
+                    "cus_23",
+                    "client23@example.test",
+                    "Customer 23",
+                    false
+                ],
+                [
+                    "cus_24",
+                    "client24@example.test",
+                    "Customer 24",
+                    false
+                ],
+                [
+                    "cus_25",
+                    "client25@example.test",
+                    "Customer 25",
+                    false
+                ],
+                [
+                    "cus_26",
+                    "client26@example.test",
+                    "Customer 26",
+                    false
+                ],
+                [
+                    "cus_27",
+                    "client27@example.test",
+                    "Customer 27",
+                    false
+                ],
+                [
+                    "cus_28",
+                    "client28@example.test",
+                    "Customer 28",
+                    false
+                ],
+                [
+                    "cus_29",
+                    "client29@example.test",
+                    "Customer 29",
+                    false
+                ],
+                [
+                    "cus_30",
+                    "client30@example.test",
+                    "Customer 30",
+                    false
+                ],
+                [
+                    "cus_31",
+                    "client31@example.test",
+                    "Customer 31",
+                    false
+                ],
+                [
+                    "cus_32",
+                    "client32@example.test",
+                    "Customer 32",
+                    false
+                ],
+                [
+                    "cus_33",
+                    "client33@example.test",
+                    "Customer 33",
+                    false
+                ],
+                [
+                    "cus_34",
+                    "client34@example.test",
+                    "Customer 34",
+                    false
+                ],
+                [
+                    "cus_35",
+                    "client35@example.test",
+                    "Customer 35",
+                    false
+                ],
+                [
+                    "cus_36",
+                    "client36@example.test",
+                    "Customer 36",
+                    false
+                ],
+                [
+                    "cus_37",
+                    "client37@example.test",
+                    "Customer 37",
+                    false
+                ],
+                [
+                    "cus_38",
+                    "client38@example.test",
+                    "Customer 38",
+                    false
+                ],
+                [
+                    "cus_39",
+                    "client39@example.test",
+                    "Customer 39",
+                    false
+                ],
+                [
+                    "cus_40",
+                    "client40@example.test",
+                    "Customer 40",
+                    false
+                ],
+                [
+                    "cus_41",
+                    "client41@example.test",
+                    "Customer 41",
+                    false
+                ],
+                [
+                    "cus_42",
+                    "client42@example.test",
+                    "Customer 42",
+                    false
+                ],
+                [
+                    "cus_43",
+                    "client43@example.test",
+                    "Customer 43",
+                    false
+                ],
+                [
+                    "cus_44",
+                    "client44@example.test",
+                    "Customer 44",
+                    false
+                ],
+                [
+                    "cus_45",
+                    "client45@example.test",
+                    "Customer 45",
+                    false
+                ],
+                [
+                    "cus_46",
+                    "client46@example.test",
+                    "Customer 46",
+                    false
+                ],
+                [
+                    "cus_47",
+                    "client47@example.test",
+                    "Customer 47",
+                    false
+                ],
+                [
+                    "cus_48",
+                    "client48@example.test",
+                    "Customer 48",
+                    false
+                ],
+                [
+                    "cus_49",
+                    "client49@example.test",
+                    "Customer 49",
+                    false
+                ],
+                [
+                    "cus_50",
+                    "client50@example.test",
+                    "Customer 50",
+                    false
+                ]
+            ],
+            "url": "/v1/customers"
+        },
+        "fixture_sha256": "ebcfb3c99f127f0d25c811537fe3b03e6d4d1afcfe34acd568b594fc862bacce",
+        "files": [
+            "/measure/harness/call.php",
+            "/bench/sdk/B/vendor/autoload.php",
+            "/bench/sdk/B/vendor/composer/autoload_real.php",
+            "/bench/sdk/B/vendor/composer/platform_check.php",
+            "/bench/sdk/B/vendor/composer/ClassLoader.php",
+            "/bench/sdk/B/vendor/composer/autoload_static.php",
+            "/bench/sdk/B/vendor/symfony/deprecation-contracts/function.php",
+            "/bench/sdk/B/vendor/symfony/polyfill-php80/bootstrap.php",
+            "/bench/sdk/B/vendor/ralouphie/getallheaders/src/getallheaders.php",
+            "/bench/sdk/B/vendor/guzzlehttp/guzzle/src/functions_include.php",
+            "/bench/sdk/B/vendor/guzzlehttp/guzzle/src/functions.php",
+            "/bench/sdk/B/vendor/guzzlehttp/guzzle/src/Client.php",
+            "/bench/sdk/B/vendor/guzzlehttp/guzzle/src/ClientTrait.php",
+            "/bench/sdk/B/vendor/guzzlehttp/guzzle/src/ClientInterface.php",
+            "/bench/sdk/B/vendor/psr/http-client/src/ClientInterface.php",
+            "/bench/sdk/B/vendor/guzzlehttp/guzzle/src/HandlerStack.php",
+            "/bench/sdk/B/vendor/guzzlehttp/guzzle/src/Middleware.php",
+            "/bench/sdk/B/vendor/guzzlehttp/guzzle/src/Multiplexing.php",
+            "/bench/sdk/B/vendor/guzzlehttp/guzzle/src/Handler/CurlShareHandleState.php",
+            "/bench/sdk/B/vendor/guzzlehttp/guzzle/src/TransportSharing.php",
+            "/bench/sdk/B/vendor/guzzlehttp/guzzle/src/RedirectMiddleware.php",
+            "/bench/sdk/B/vendor/guzzlehttp/guzzle/src/Utils.php",
+            "/bench/sdk/B/src/Configuration.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Configuration.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Security/SecurityCredentials.php",
+            "/bench/sdk/B/src/Client.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/ApiClient.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Execution/ServerSelection.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Transport/Psr18Transport.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Transport/TransportInterface.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Transport/Psr18Options.php",
+            "/bench/sdk/B/src/Resources/V1/Customers.php",
+            "/bench/sdk/B/src/Params/Query/V1/Customers/Get.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/QueryParams.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Param.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Model.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Omitted.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/AdditionalPropertyStore.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Operation.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Execution/InputBuilder.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/RequestInput.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Execution/RequestBuilder.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Execution/RequestParameters.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Execution/OperationPlan.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Execution/RequestBody.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/MediaType.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Execution/ResponseDecoder.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Execution/PreparedRequest.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Security/SecurityApplier.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Security/AppliedSecurity.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/QuerySerializer.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/ParameterValues.php",
+            "/bench/sdk/B/vendor/guzzlehttp/psr7/src/Query.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/CookieHeader.php",
+            "/bench/sdk/B/vendor/guzzlehttp/psr7/src/Request.php",
+            "/bench/sdk/B/vendor/guzzlehttp/psr7/src/MessageTrait.php",
+            "/bench/sdk/B/vendor/psr/http-message/src/RequestInterface.php",
+            "/bench/sdk/B/vendor/psr/http-message/src/MessageInterface.php",
+            "/bench/sdk/B/vendor/guzzlehttp/psr7/src/Uri.php",
+            "/bench/sdk/B/vendor/psr/http-message/src/UriInterface.php",
+            "/bench/sdk/B/vendor/guzzlehttp/psr7/src/Utils.php",
+            "/bench/sdk/B/vendor/guzzlehttp/psr7/src/Rfc3986.php",
+            "/bench/sdk/B/vendor/guzzlehttp/psr7/src/Stream.php",
+            "/bench/sdk/B/vendor/psr/http-message/src/StreamInterface.php",
+            "/bench/sdk/B/vendor/guzzlehttp/guzzle/src/RequestOptions.php",
+            "/bench/sdk/B/vendor/guzzlehttp/promises/src/Create.php",
+            "/bench/sdk/B/vendor/guzzlehttp/guzzle/src/PrepareBodyMiddleware.php",
+            "/bench/sdk/B/vendor/guzzlehttp/psr7/src/Response.php",
+            "/bench/sdk/B/vendor/psr/http-message/src/ResponseInterface.php",
+            "/bench/sdk/B/vendor/guzzlehttp/promises/src/FulfilledPromise.php",
+            "/bench/sdk/B/vendor/guzzlehttp/promises/src/PromiseInterface.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Transport/HttpResponse.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/JsonHydrator.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/DTO.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Hydrator.php",
+            "/bench/sdk/B/src/Responses/V1/Customers/GetStatus200.php",
+            "/bench/sdk/B/src/Enums/V1/Customers/GetStatus200/GetStatus200ObjectEnum.php",
+            "/bench/sdk/B/src/Collections/V1/Customers/GetStatus200/GetStatus200DataCollection.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/TypedArray.php",
+            "/bench/sdk/B/vendor/sdk-generator/typed-array/src/TypedArray.php",
+            "/bench/sdk/B/src/DTOs/Customer.php",
+            "/bench/sdk/B/src/Enums/Customer/ObjectEnum.php",
+            "/bench/sdk/B/src/DTOs/Customer/MetadataMap.php",
+            "/bench/sdk/B/vendor/sdk-generator/sdk-runtime/src/Map.php"
+        ],
+        "process_entry_ns": 8751404,
+        "process_to_first_ns": 15868111,
+        "whole_process_ns": 33293053,
+        "cached_php_files": 84,
+        "cache_missing_paths": []
+    },
+    "C": {
+        "composer_ns": 454536,
+        "mock_ns": 1445751,
+        "client_ns": 617279,
+        "first_ns": 3899949,
+        "second_ns": 227471,
+        "warm_ns": 15310542,
+        "warm_calls": 100,
+        "client_retained_bytes": 165944,
+        "first_retained_bytes": 1387968,
+        "peak_php_bytes": 3069840,
+        "peak_php_allocated_bytes": 4194304,
+        "max_rss_kib": 31972,
+        "included_files": {
+            "composer": 11,
+            "mock": 22,
+            "client": 32,
+            "first": 82,
+            "second": 82,
+            "warm": 82
+        },
+        "request": {
+            "method": "GET",
+            "uri": "https://api.stripe.test/v1/customers?limit=50",
+            "protocol": "1.1",
+            "headers": {
+                "accept": [
+                    "application/json"
+                ],
+                "authorization": [
+                    "Bearer sk_test_x"
+                ],
+                "host": [
+                    "api.stripe.test"
+                ],
+                "user-agent": [
+                    "GuzzleHttp/7"
+                ]
+            },
+            "body": ""
+        },
+        "hydrated": {
+            "rows": [
+                [
+                    "cus_1",
+                    "client1@example.test",
+                    "Customer 1",
+                    false
+                ],
+                [
+                    "cus_2",
+                    "client2@example.test",
+                    "Customer 2",
+                    false
+                ],
+                [
+                    "cus_3",
+                    "client3@example.test",
+                    "Customer 3",
+                    false
+                ],
+                [
+                    "cus_4",
+                    "client4@example.test",
+                    "Customer 4",
+                    false
+                ],
+                [
+                    "cus_5",
+                    "client5@example.test",
+                    "Customer 5",
+                    false
+                ],
+                [
+                    "cus_6",
+                    "client6@example.test",
+                    "Customer 6",
+                    false
+                ],
+                [
+                    "cus_7",
+                    "client7@example.test",
+                    "Customer 7",
+                    false
+                ],
+                [
+                    "cus_8",
+                    "client8@example.test",
+                    "Customer 8",
+                    false
+                ],
+                [
+                    "cus_9",
+                    "client9@example.test",
+                    "Customer 9",
+                    false
+                ],
+                [
+                    "cus_10",
+                    "client10@example.test",
+                    "Customer 10",
+                    false
+                ],
+                [
+                    "cus_11",
+                    "client11@example.test",
+                    "Customer 11",
+                    false
+                ],
+                [
+                    "cus_12",
+                    "client12@example.test",
+                    "Customer 12",
+                    false
+                ],
+                [
+                    "cus_13",
+                    "client13@example.test",
+                    "Customer 13",
+                    false
+                ],
+                [
+                    "cus_14",
+                    "client14@example.test",
+                    "Customer 14",
+                    false
+                ],
+                [
+                    "cus_15",
+                    "client15@example.test",
+                    "Customer 15",
+                    false
+                ],
+                [
+                    "cus_16",
+                    "client16@example.test",
+                    "Customer 16",
+                    false
+                ],
+                [
+                    "cus_17",
+                    "client17@example.test",
+                    "Customer 17",
+                    false
+                ],
+                [
+                    "cus_18",
+                    "client18@example.test",
+                    "Customer 18",
+                    false
+                ],
+                [
+                    "cus_19",
+                    "client19@example.test",
+                    "Customer 19",
+                    false
+                ],
+                [
+                    "cus_20",
+                    "client20@example.test",
+                    "Customer 20",
+                    false
+                ],
+                [
+                    "cus_21",
+                    "client21@example.test",
+                    "Customer 21",
+                    false
+                ],
+                [
+                    "cus_22",
+                    "client22@example.test",
+                    "Customer 22",
+                    false
+                ],
+                [
+                    "cus_23",
+                    "client23@example.test",
+                    "Customer 23",
+                    false
+                ],
+                [
+                    "cus_24",
+                    "client24@example.test",
+                    "Customer 24",
+                    false
+                ],
+                [
+                    "cus_25",
+                    "client25@example.test",
+                    "Customer 25",
+                    false
+                ],
+                [
+                    "cus_26",
+                    "client26@example.test",
+                    "Customer 26",
+                    false
+                ],
+                [
+                    "cus_27",
+                    "client27@example.test",
+                    "Customer 27",
+                    false
+                ],
+                [
+                    "cus_28",
+                    "client28@example.test",
+                    "Customer 28",
+                    false
+                ],
+                [
+                    "cus_29",
+                    "client29@example.test",
+                    "Customer 29",
+                    false
+                ],
+                [
+                    "cus_30",
+                    "client30@example.test",
+                    "Customer 30",
+                    false
+                ],
+                [
+                    "cus_31",
+                    "client31@example.test",
+                    "Customer 31",
+                    false
+                ],
+                [
+                    "cus_32",
+                    "client32@example.test",
+                    "Customer 32",
+                    false
+                ],
+                [
+                    "cus_33",
+                    "client33@example.test",
+                    "Customer 33",
+                    false
+                ],
+                [
+                    "cus_34",
+                    "client34@example.test",
+                    "Customer 34",
+                    false
+                ],
+                [
+                    "cus_35",
+                    "client35@example.test",
+                    "Customer 35",
+                    false
+                ],
+                [
+                    "cus_36",
+                    "client36@example.test",
+                    "Customer 36",
+                    false
+                ],
+                [
+                    "cus_37",
+                    "client37@example.test",
+                    "Customer 37",
+                    false
+                ],
+                [
+                    "cus_38",
+                    "client38@example.test",
+                    "Customer 38",
+                    false
+                ],
+                [
+                    "cus_39",
+                    "client39@example.test",
+                    "Customer 39",
+                    false
+                ],
+                [
+                    "cus_40",
+                    "client40@example.test",
+                    "Customer 40",
+                    false
+                ],
+                [
+                    "cus_41",
+                    "client41@example.test",
+                    "Customer 41",
+                    false
+                ],
+                [
+                    "cus_42",
+                    "client42@example.test",
+                    "Customer 42",
+                    false
+                ],
+                [
+                    "cus_43",
+                    "client43@example.test",
+                    "Customer 43",
+                    false
+                ],
+                [
+                    "cus_44",
+                    "client44@example.test",
+                    "Customer 44",
+                    false
+                ],
+                [
+                    "cus_45",
+                    "client45@example.test",
+                    "Customer 45",
+                    false
+                ],
+                [
+                    "cus_46",
+                    "client46@example.test",
+                    "Customer 46",
+                    false
+                ],
+                [
+                    "cus_47",
+                    "client47@example.test",
+                    "Customer 47",
+                    false
+                ],
+                [
+                    "cus_48",
+                    "client48@example.test",
+                    "Customer 48",
+                    false
+                ],
+                [
+                    "cus_49",
+                    "client49@example.test",
+                    "Customer 49",
+                    false
+                ],
+                [
+                    "cus_50",
+                    "client50@example.test",
+                    "Customer 50",
+                    false
+                ]
+            ],
+            "url": "/v1/customers"
+        },
+        "fixture_sha256": "ebcfb3c99f127f0d25c811537fe3b03e6d4d1afcfe34acd568b594fc862bacce",
+        "files": [
+            "/measure/harness/call.php",
+            "/bench/sdk/C/vendor/autoload.php",
+            "/bench/sdk/C/vendor/composer/autoload_real.php",
+            "/bench/sdk/C/vendor/composer/platform_check.php",
+            "/bench/sdk/C/vendor/composer/ClassLoader.php",
+            "/bench/sdk/C/vendor/composer/autoload_static.php",
+            "/bench/sdk/C/vendor/symfony/deprecation-contracts/function.php",
+            "/bench/sdk/C/vendor/symfony/polyfill-php80/bootstrap.php",
+            "/bench/sdk/C/vendor/ralouphie/getallheaders/src/getallheaders.php",
+            "/bench/sdk/C/vendor/guzzlehttp/guzzle/src/functions_include.php",
+            "/bench/sdk/C/vendor/guzzlehttp/guzzle/src/functions.php",
+            "/bench/sdk/C/vendor/guzzlehttp/guzzle/src/Client.php",
+            "/bench/sdk/C/vendor/guzzlehttp/guzzle/src/ClientTrait.php",
+            "/bench/sdk/C/vendor/guzzlehttp/guzzle/src/ClientInterface.php",
+            "/bench/sdk/C/vendor/psr/http-client/src/ClientInterface.php",
+            "/bench/sdk/C/vendor/guzzlehttp/guzzle/src/HandlerStack.php",
+            "/bench/sdk/C/vendor/guzzlehttp/guzzle/src/Middleware.php",
+            "/bench/sdk/C/vendor/guzzlehttp/guzzle/src/Multiplexing.php",
+            "/bench/sdk/C/vendor/guzzlehttp/guzzle/src/Handler/CurlShareHandleState.php",
+            "/bench/sdk/C/vendor/guzzlehttp/guzzle/src/TransportSharing.php",
+            "/bench/sdk/C/vendor/guzzlehttp/guzzle/src/RedirectMiddleware.php",
+            "/bench/sdk/C/vendor/guzzlehttp/guzzle/src/Utils.php",
+            "/bench/sdk/C/src/Configuration.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Configuration.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Security/SecurityCredentials.php",
+            "/bench/sdk/C/src/Client.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/ApiClient.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Execution/ServerSelection.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Transport/Psr18Transport.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Transport/TransportInterface.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Transport/Psr18Options.php",
+            "/bench/sdk/C/src/Resources/V1/Customers.php",
+            "/bench/sdk/C/src/Params/Query/V1/Customers/Get.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/QueryParams.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Param.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Model.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Omitted.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Operation.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Execution/InputBuilder.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/RequestInput.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Execution/RequestBuilder.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Execution/RequestParameters.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Execution/OperationPlan.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Execution/ResponseDecoder.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/MediaType.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Execution/PreparedRequest.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Security/SecurityApplier.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Security/AppliedSecurity.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Wire.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/QuerySerializer.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/ParameterValues.php",
+            "/bench/sdk/C/vendor/guzzlehttp/psr7/src/Query.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/CookieHeader.php",
+            "/bench/sdk/C/vendor/guzzlehttp/psr7/src/Request.php",
+            "/bench/sdk/C/vendor/guzzlehttp/psr7/src/MessageTrait.php",
+            "/bench/sdk/C/vendor/psr/http-message/src/RequestInterface.php",
+            "/bench/sdk/C/vendor/psr/http-message/src/MessageInterface.php",
+            "/bench/sdk/C/vendor/guzzlehttp/psr7/src/Uri.php",
+            "/bench/sdk/C/vendor/psr/http-message/src/UriInterface.php",
+            "/bench/sdk/C/vendor/guzzlehttp/psr7/src/Utils.php",
+            "/bench/sdk/C/vendor/guzzlehttp/psr7/src/Rfc3986.php",
+            "/bench/sdk/C/vendor/guzzlehttp/psr7/src/Stream.php",
+            "/bench/sdk/C/vendor/psr/http-message/src/StreamInterface.php",
+            "/bench/sdk/C/vendor/guzzlehttp/guzzle/src/RequestOptions.php",
+            "/bench/sdk/C/vendor/guzzlehttp/promises/src/Create.php",
+            "/bench/sdk/C/vendor/guzzlehttp/guzzle/src/PrepareBodyMiddleware.php",
+            "/bench/sdk/C/vendor/guzzlehttp/psr7/src/Response.php",
+            "/bench/sdk/C/vendor/psr/http-message/src/ResponseInterface.php",
+            "/bench/sdk/C/vendor/guzzlehttp/promises/src/FulfilledPromise.php",
+            "/bench/sdk/C/vendor/guzzlehttp/promises/src/PromiseInterface.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Transport/HttpResponse.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/JsonHydrator.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/DTO.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Hydrator.php",
+            "/bench/sdk/C/src/Responses/V1/Customers/GetStatus200.php",
+            "/bench/sdk/C/src/Enums/Object/ExternalAccountsEnum.php",
+            "/bench/sdk/C/src/Collections/CustomerArray.php",
+            "/bench/sdk/C/vendor/sdk-generator/typed-array/src/TypedArray.php",
+            "/bench/sdk/C/src/DTOs/Customer.php",
+            "/bench/sdk/C/src/Enums/Object/CustomerEnum.php",
+            "/bench/sdk/C/src/DTOs/Customer/MetadataMap.php",
+            "/bench/sdk/C/vendor/sdk-generator/sdk-runtime/src/Map.php"
+        ],
+        "process_entry_ns": 8250288,
+        "process_to_first_ns": 14677606,
+        "whole_process_ns": 32451454,
+        "cached_php_files": 82,
+        "cache_missing_paths": []
+    }
+}

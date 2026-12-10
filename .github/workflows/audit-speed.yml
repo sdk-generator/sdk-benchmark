@@ -1,0 +1,159 @@
+name: Audit speed
+
+# Manual: one mocked call through Guzzle, our SDK (published generator and runtime) against OpenAPI Generator,
+# on the same runner, best of 7 interleaved runs. See runtime/README.md.
+on:
+  workflow_dispatch:
+    inputs:
+      calls:
+        description: 'Calls per run'
+        default: '20000'
+      spec:
+        description: 'Specification to use'
+        type: choice
+        options:
+          - accounts-openapi30
+          - orders-openapi30
+        default: 'accounts-openapi30'
+      checkout:
+        description: 'Also time our SDK built from the requested runtime and generator refs as well as the published packages'
+        type: boolean
+        default: false
+      runtime_ref:
+        description: 'Ref of sdk-runtime to use with checkout'
+        default: 'main'
+      generator_ref:
+        description: 'Ref of sdk-generator to use with checkout'
+        default: 'main'
+      profile:
+        description: 'Profile our SDK with Xdebug instead of timing it'
+        type: boolean
+        default: false
+      cold:
+        description: 'Also time the first call in a fresh process (median of 41 processes per tool, without and with OPcache)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+env:
+  AUDIT_SPEC: ${{ inputs.spec }}
+  AUDIT_CHECKOUT: ${{ inputs.checkout }}
+
+jobs:
+  speed:
+    name: Speed against OpenAPI Generator
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        if: inputs.checkout
+        with:
+          repository: sdk-generator/sdk-runtime
+          ref: ${{ inputs.runtime_ref }}
+          path: runtime-checkout
+      - uses: actions/checkout@v7
+        if: inputs.checkout
+        with:
+          repository: sdk-generator/sdk-generator
+          ref: ${{ inputs.generator_ref }}
+          path: generator-checkout
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          tools: composer:v2
+          coverage: ${{ inputs.profile && 'xdebug' || 'none' }}
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Keep the OpenAPI Generator jar between runs (Maven Central answers 429 to runners at times)
+        uses: actions/cache@v4
+        with:
+          path: /tmp/oag.jar
+          key: openapi-generator-cli-7.26.0
+      - name: Install the published generator and runtime
+        run: |
+          mkdir -p /tmp/gen && cd /tmp/gen
+          composer require sdk-generator/sdk-generator --no-interaction --no-progress
+          composer show sdk-generator/sdk-generator | grep -E '^(name|versions)'
+          composer show sdk-generator/sdk-runtime | grep -E '^(name|versions)'
+      - name: Generate both SDKs from the same specification
+        run: |
+          OUT=/tmp/audit-out; mkdir -p "$OUT"
+          php /tmp/gen/vendor/bin/generate-sdk.php "runtime/audit/specs/$AUDIT_SPEC.json" "$OUT/ours-$AUDIT_SPEC" 'Ours' ours/accounts
+          [[ -s /tmp/oag.jar ]] || curl -fLsS --retry 5 --retry-delay 15 --retry-all-errors -o /tmp/oag.jar https://repo.maven.apache.org/maven2/org/openapitools/openapi-generator-cli/7.26.0/openapi-generator-cli-7.26.0.jar
+          java -jar /tmp/oag.jar generate -i "runtime/audit/specs/$AUDIT_SPEC.json" -g php -o "$OUT/oag-$AUDIT_SPEC" \
+            --additional-properties=invokerPackage=Oag,composerPackageName=bench/accounts,library=guzzle,modern=true
+      - name: Build our SDK from the selected runtime and generator refs
+        if: ${{ inputs.checkout }}
+        run: |
+          mkdir -p /tmp/gen2 && cd /tmp/gen2 && echo "{}" > composer.json
+          runtime_version=$(tr -d '[:space:]' < "$GITHUB_WORKSPACE/runtime-checkout/VERSION")
+          composer config repositories.runtime "$(jq -cn --arg path "$GITHUB_WORKSPACE/runtime-checkout" --arg version "$runtime_version" '{type: "path", url: $path, options: {versions: {"sdk-generator/sdk-runtime": $version}}}')"
+          composer config repositories.generator "$(jq -cn --arg path "$GITHUB_WORKSPACE/generator-checkout" '{type: "path", url: $path, options: {versions: {"sdk-generator/sdk-generator": "dev-benchmark"}}}')"
+          composer require "sdk-generator/sdk-runtime:$runtime_version" sdk-generator/sdk-generator:dev-benchmark --no-interaction --no-progress
+          git -C "$GITHUB_WORKSPACE/runtime-checkout" rev-parse HEAD
+          git -C "$GITHUB_WORKSPACE/generator-checkout" rev-parse HEAD
+          composer show sdk-generator/sdk-runtime | grep -E '^(name|versions)'
+          composer show sdk-generator/sdk-generator | grep -E '^(name|versions)'
+          mkdir -p /tmp/audit-out2
+          php /tmp/gen2/vendor/bin/generate-sdk.php "$GITHUB_WORKSPACE/runtime/audit/specs/$AUDIT_SPEC.json" /tmp/audit-out2/ours-$AUDIT_SPEC 'Ours' ours/accounts
+          ln -s /tmp/audit-out/oag-$AUDIT_SPEC /tmp/audit-out2/oag-$AUDIT_SPEC
+          find /tmp/audit-out2/ours-$AUDIT_SPEC/src/DTOs -name '*.php' | head -3 | xargs sed -n 1,80p
+      - name: Measure
+        if: ${{ !inputs.profile }}
+        env:
+          AUDIT_AUTOLOAD: /tmp/gen/vendor/autoload.php
+          AUDIT_OUT: /tmp/audit-out
+          CALLS: ${{ inputs.calls }}
+        run: |
+          for i in 1 2 3 4 5 6 7; do
+            php runtime/audit/bench.php oag "$CALLS"
+            php runtime/audit/bench.php ours "$CALLS"
+            if [ "$AUDIT_CHECKOUT" = "true" ]; then
+              AUDIT_AUTOLOAD=/tmp/gen2/vendor/autoload.php AUDIT_OUT=/tmp/audit-out2 php runtime/audit/bench.php ours "$CALLS" | sed 's/^ours:/checkout:/'
+            fi
+          done | tee /tmp/speed.txt
+          {
+            echo '### Best of 7 (microseconds per call)'
+            for t in oag ours checkout; do
+              grep "^$t:" /tmp/speed.txt | sed -E 's/^[a-z]+: ([0-9.]+) us.*/\1/' | sort -n | head -1 | sed "s/^/$t: /"
+            done
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: First call in a fresh process
+        if: ${{ inputs.cold && !inputs.profile }}
+        env:
+          AUDIT_OUT: /tmp/audit-out
+        run: |
+          # One process is one sample: the tools take turns, so a slow moment of the runner hits all of them.
+          # "OPcache" keeps compiled files on disk between processes (opcache.file_cache), the closest a CLI gets to a warm server.
+          OPCACHE='-d opcache.enable_cli=1 -d opcache.file_cache=/tmp/opcache -d opcache.file_cache_only=1'
+          mkdir -p /tmp/opcache
+          for mode in plain opcache; do
+            flags=''; [ "$mode" = opcache ] && flags="$OPCACHE"
+            for i in $(seq 1 41); do
+              AUDIT_AUTOLOAD=/tmp/gen/vendor/autoload.php php $flags runtime/audit/bench-cold.php oag
+              AUDIT_AUTOLOAD=/tmp/gen/vendor/autoload.php php $flags runtime/audit/bench-cold.php ours
+              if [ "$AUDIT_CHECKOUT" = "true" ]; then
+                AUDIT_AUTOLOAD=/tmp/gen2/vendor/autoload.php AUDIT_OUT=/tmp/audit-out2 php $flags runtime/audit/bench-cold.php ours | sed 's/"tool":"ours"/"tool":"checkout"/'
+              fi
+            done > "/tmp/cold-$mode.jsonl"
+            # The first OPcache round fills the cache: it is a compile, not a warm start, so it is left out.
+            tools=2; [ "$AUDIT_CHECKOUT" = "true" ] && tools=3
+            [ "$mode" = opcache ] && sed -i "1,${tools}d" /tmp/cold-opcache.jsonl
+            { echo "### First call in a fresh process ($mode, medians)"; echo; python3 runtime/audit/bench-cold-summary.py < "/tmp/cold-$mode.jsonl"; echo; } | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+      - name: Profile our SDK (self time per function)
+        if: ${{ inputs.profile }}
+        env:
+          AUDIT_AUTOLOAD: ${{ inputs.checkout && '/tmp/gen2/vendor/autoload.php' || '/tmp/gen/vendor/autoload.php' }}
+          AUDIT_OUT: ${{ inputs.checkout && '/tmp/audit-out2' || '/tmp/audit-out' }}
+        run: |
+          mkdir -p /tmp/prof
+          php -m | grep -i xdebug || { echo 'Xdebug is not loaded'; exit 1; }
+          XDEBUG_MODE=profile php -d xdebug.start_with_request=yes -d xdebug.use_compression=false -d xdebug.output_dir=/tmp/prof -d xdebug.profiler_output_name=cachegrind.out.ours runtime/audit/bench.php ours 3000
+          ls -la /tmp/prof
+          python3 runtime/audit/profile-top.py /tmp/prof/cachegrind.out.ours 45 | tee -a "$GITHUB_STEP_SUMMARY"

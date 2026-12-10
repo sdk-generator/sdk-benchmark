@@ -1,0 +1,24 @@
+{
+  "historico": {
+    "generador": "2cdc585cf22af13f2a6676d55850406a00bb3e6b",
+    "runtime": "7627a2a6765a157db30268bb9b471975cf1f198a",
+    "typed_array": "8cb2a07af58039b5a23aac4fdf9cf22280ac9f91"
+  },
+  "publicado": {
+    "generador": "98a04cbaccd83407625f715be877107a7d67782b",
+    "runtime": "09ff7a79cb0a816486b2d10726e3d147ef3f6655",
+    "typed_array": "8cb2a07af58039b5a23aac4fdf9cf22280ac9f91"
+  },
+  "integrado": {
+    "generador": "7cc11bb87447b15d2cacc442cb28e9afa298df71",
+    "runtime": "acd66a1bed7036b00de078978a97e289cd15af17",
+    "typed_array": "dac947189dad89aba6973cb52850c087011e63d1",
+    "alias_runtime": "2.1.99",
+    "alias_typed_array": "1.5.0"
+  },
+  "contrato": {
+    "stripe": "9920bea80f8006a1bc11d2358e8d1660606c3971",
+    "sha256": "7cff4cc46d0654101a36a3302f7544640f5f73e4f3cad6f264f0e23c19fa1776"
+  },
+  "docker_image": "sha256:ca896bc4a3c710dc83891c6af0283f91ccec8f3406f0ce3172d88e2f08472d86"
+}
