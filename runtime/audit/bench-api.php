@@ -20,8 +20,11 @@ $answers = rtrim(getenv('ANSWERS') ?: throw new RuntimeException('Set ANSWERS.')
 $body = file_get_contents("$answers/$scenario.json") ?: throw new RuntimeException("Missing $scenario.json");
 $sent = json_decode($body, true, 512, JSON_THROW_ON_ERROR);
 
-/** Builds a generated parameter class from named arguments, turning a string into the enum the argument declares. */
+/** Builds path parameters for either the published DTO constructor or the candidate named arguments. */
 $build = static function (string $class, array $values): object {
+    if (is_subclass_of($class, \SDKGenerator\Runtime\DTO::class)) {
+        return new $class((object) $values);
+    }
     foreach ((new ReflectionMethod($class, '__construct'))->getParameters() as $parameter) {
         $type = $parameter->getType();
         foreach ($type instanceof ReflectionUnionType ? $type->getTypes() : [$type] as $option) {

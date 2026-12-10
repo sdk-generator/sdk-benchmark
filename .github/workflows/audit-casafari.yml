@@ -81,7 +81,7 @@ jobs:
           composer show sdk-generator/sdk-runtime --working-dir=/tmp/ours | grep -E '^(name|versions|source)' | cut -c1-120
       - name: OpenAPI Generator 7.26.0 from the same contract
         run: |
-          [[ -s /tmp/og.jar ]] || curl -fLsS --retry 5 --retry-delay 15 --retry-all-errors -o /tmp/og.jar https://repo.maven.apache.org/maven2/org/openapitools/openapi-generator-cli/7.26.0/openapi-generator-cli-7.26.0.jar
+          bash benchmark/oag-jar.sh 7.26.0 /tmp/og.jar >/dev/null
           # Its validator refuses the contract (repeated tags); ours accepts it.
           java -Xms64m -Xmx1g -jar /tmp/og.jar generate --skip-validate-spec -g php -i casafari/contract/openapi.json -o /tmp/oag \
             --additional-properties='invokerPackage=OpenAPI\Client,composerPackageName=bench/casafari,library=guzzle,modern=true' \

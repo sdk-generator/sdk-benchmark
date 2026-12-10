@@ -4,7 +4,7 @@ declare(strict_types=1);
 /**
  * One process, one SDK, one scenario against a real public API's published contract; prints one JSON line.
  * Usage: php bench-api.php <api> <ours|oag|fern> <scenario> <calls> [<vendor/autoload.php> <answers dir>]
- *        (or AUTOLOAD=… ANSWERS=… in the environment instead of the last two arguments)
+ *        (or AUTOLOAD=â€¦ ANSWERS=â€¦ in the environment instead of the last two arguments)
  * Copy of sdk-runtime's audit/bench-api.php with a Fern client added for PokeAPI (docs/COMPARISON.md).
  * The answers are real ones, fetched once before the run (ANSWERS/<scenario>.json), and the same for both tools: a Guzzle
  * mock handler, no network during the measurement. The model that comes back must carry what was sent, or the speed means nothing.
@@ -22,8 +22,11 @@ $answers = rtrim(($argv[6] ?? null) ?: getenv('ANSWERS') ?: throw new RuntimeExc
 $body = file_get_contents("$answers/$scenario.json") ?: throw new RuntimeException("Missing $scenario.json");
 $sent = json_decode($body, true, 512, JSON_THROW_ON_ERROR);
 
-/** Builds a generated parameter class from named arguments, turning a string into the enum the argument declares. */
+/** Builds path parameters for either the published DTO constructor or the candidate named arguments. */
 $build = static function (string $class, array $values): object {
+    if (is_subclass_of($class, \SDKGenerator\Runtime\DTO::class)) {
+        return new $class((object) $values);
+    }
     foreach ((new ReflectionMethod($class, '__construct'))->getParameters() as $parameter) {
         $type = $parameter->getType();
         foreach ($type instanceof ReflectionUnionType ? $type->getTypes() : [$type] as $option) {

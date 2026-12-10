@@ -84,7 +84,7 @@ jobs:
         run: |
           OUT=/tmp/audit-out; mkdir -p "$OUT"
           php /tmp/gen/vendor/bin/generate-sdk.php "runtime/audit/specs/$AUDIT_SPEC.json" "$OUT/ours-$AUDIT_SPEC" 'Ours' ours/accounts
-          [[ -s /tmp/oag.jar ]] || curl -fLsS --retry 5 --retry-delay 15 --retry-all-errors -o /tmp/oag.jar https://repo.maven.apache.org/maven2/org/openapitools/openapi-generator-cli/7.26.0/openapi-generator-cli-7.26.0.jar
+          bash benchmark/oag-jar.sh 7.26.0 /tmp/oag.jar >/dev/null
           java -jar /tmp/oag.jar generate -i "runtime/audit/specs/$AUDIT_SPEC.json" -g php -o "$OUT/oag-$AUDIT_SPEC" \
             --additional-properties=invokerPackage=Oag,composerPackageName=bench/accounts,library=guzzle,modern=true
       - name: Build our SDK from the selected runtime and generator refs
