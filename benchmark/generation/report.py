@@ -1,7 +1,14 @@
 #!/usr/bin/env python3
 import csv, pathlib, statistics, sys
-rows=list(csv.DictReader(open(sys.argv[1],newline="",encoding="utf8")))
-if len(rows)!=18: raise RuntimeError(f"Expected 18 runs, got {len(rows)}")
+with open(sys.argv[1], newline="", encoding="utf8") as source:
+    rows = list(csv.DictReader(source))
+
+apis = ("accounts", "catalog")
+tools = ("ours", "openapi")
+expected = {(api, tool, str(trial)) for api in apis for tool in tools for trial in range(1, 4)}
+actual = {(row["api"], row["implementation"], row["trial"]) for row in rows}
+if actual != expected or len(rows) != len(expected):
+    raise RuntimeError(f"Expected {len(expected)} distinct API/tool/trial combinations")
 def med(api, tool, column):
     data=[float(r[column]) for r in rows if r["api"]==api and r["implementation"]==tool]
     if len(data)!=3: raise RuntimeError(f"Missing trials for {api}/{tool}")
@@ -16,8 +23,8 @@ lines=[
  "| API | Generator | Wall s median | Peak RSS MiB | PHP files | PHP KiB | PHP LOC | Full generated KiB | Composer direct deps excluding PHP |",
  "|---|---|---:|---:|---:|---:|---:|---:|---:|",
 ]
-for api in ("accounts","catalog"):
-  for tool in ("ours","openapi"):
+for api in apis:
+  for tool in tools:
     m=lambda k:med(api,tool,k)
     lines.append(f"| {api} | {tool} | {m('wall_seconds'):.3f} | {m('peak_rss_kib')/1024:.1f} | {m('php_files'):.0f} | {m('php_source_bytes')/1024:.1f} | {m('php_source_lines'):.0f} | {m('package_total_bytes')/1024:.1f} | {m('composer_require_count'):.0f} |")
 lines+=["",
