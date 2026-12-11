@@ -3,11 +3,12 @@ declare(strict_types=1);
 
 /**
  * One process, one SDK, one scenario against a real public API's published contract; prints one JSON line.
- * Usage: AUTOLOAD=/path/vendor/autoload.php ANSWERS=/dir php bench-api.php <api> <ours|oag> <scenario> <calls>
+ * Usage: php bench-api.php <api> <ours|oag|fern> <scenario> <calls> [<vendor/autoload.php> <answers dir>]
+ * AUTOLOAD and ANSWERS can supply the two paths instead. Fern supports PokeAPI.
  * The answers are real ones, fetched once before the run (ANSWERS/<scenario>.json), and the same for both tools: a Guzzle
  * mock handler, no network during the measurement. The model that comes back must carry what was sent, or the speed means nothing.
  */
-require getenv('AUTOLOAD') ?: throw new RuntimeException('Set AUTOLOAD.');
+require ($argv[5] ?? null) ?: getenv('AUTOLOAD') ?: throw new RuntimeException('Set AUTOLOAD or pass the autoloader.');
 
 use GuzzleHttp\Client;
 use GuzzleHttp\HandlerStack;
@@ -16,7 +17,7 @@ use GuzzleHttp\Psr7\Response;
 
 [, $api, $tool, $scenario, $calls] = $argv + [null, 'pokeapi', 'ours', 'pokemon', '2000'];
 $calls = (int) $calls;
-$answers = rtrim(getenv('ANSWERS') ?: throw new RuntimeException('Set ANSWERS.'), '/');
+$answers = rtrim(($argv[6] ?? null) ?: getenv('ANSWERS') ?: throw new RuntimeException('Set ANSWERS or pass the folder.'), '/');
 $body = file_get_contents("$answers/$scenario.json") ?: throw new RuntimeException("Missing $scenario.json");
 $sent = json_decode($body, true, 512, JSON_THROW_ON_ERROR);
 
@@ -53,7 +54,12 @@ switch ("$api/$scenario") {
     case 'pokeapi/pokemon':
     case 'pokeapi/list':
         $pokemon = $scenario === 'pokemon';
-        if ($tool === 'oag') {
+        if ($tool === 'fern') {
+            $client = (new Bench\PokeApi\BenchClient(['client' => $http, 'baseUrl' => 'https://pokeapi.co']))->pokemon;
+            $request = new Bench\PokeApi\Pokemon\Requests\PokemonListRequest(['limit' => 20]);
+            $call = $pokemon ? static fn () => $client->retrieve('25') : static fn () => $client->list($request);
+            $read = $pokemon ? static fn ($m) => $m->name : static fn ($m) => count($m->results);
+        } elseif ($tool === 'oag') {
             $client = $oag(OpenAPI\Client\Api\PokemonApi::class);
             $call = $pokemon ? static fn () => $client->pokemonRetrieve('25') : static fn () => $client->pokemonList(20);
             $read = $pokemon ? static fn ($m) => $m->getName() : static fn ($m) => count($m->getResults());
@@ -71,7 +77,7 @@ switch ("$api/$scenario") {
     case 'metno/complete':
         $compact = $scenario === 'compact';
         if ($tool === 'oag') {
-            $client = $oag(OpenAPI\Client\Api\DataApi::class);
+            $client = $oag(OpenAPI\Client\Api\DataApi::class, (new OpenAPI\Client\Configuration())->setHost('https://api.met.no/weatherapi/locationforecast/2.0'));
             $call = $compact ? static fn () => $client->compactGet(41.39, 2.17) : static fn () => $client->completeGet(41.39, 2.17);
             $read = static fn ($m) => count($m->getProperties()->getTimeseries());
         } else {
@@ -91,7 +97,7 @@ switch ("$api/$scenario") {
             $call = $top
                 ? static fn () => $client->metricsPageviewsTopProjectAccessYearMonthDayGet('en.wikipedia', 'all-access', '2024', '01', 'all-days')
                 : static fn () => $client->metricsPageviewsPerArticleProjectAccessAgentArticleGranularityStartEndGet('en.wikipedia', 'all-access', 'user', 'Albert_Einstein', 'daily', '20240101', '20240131');
-            $read = static fn ($m) => count($m->getItems());
+            $read = $top ? static fn ($m) => count($m->getItems()[0]->getArticles()) : static fn ($m) => count($m->getItems());
         } else {
             $connection = $ours('WikimediaSDK');
             if ($top) {
@@ -103,9 +109,9 @@ switch ("$api/$scenario") {
                 $ids = $build(WikimediaSDK\PathParams\Metrics\Pageviews\PerArticle\ByProject\ByAccess\ByAgent\ByArticle\ByGranularity\ByStart\ByEnd::class, ['project' => 'en.wikipedia', 'access' => 'all-access', 'agent' => 'user', 'article' => 'Albert_Einstein', 'granularity' => 'daily', 'start' => '20240101', 'end' => '20240131']);
                 $call = static fn () => $resource->getByEnd($ids);
             }
-            $read = static fn ($m) => count($m->items);
+            $read = $top ? static fn ($m) => count($m->items[0]->articles) : static fn ($m) => count($m->items);
         }
-        $expected = count($sent['items']);
+        $expected = $top ? count($sent['items'][0]['articles']) : count($sent['items']);
         break;
     default:
         throw new RuntimeException("Unknown scenario $api/$scenario.");

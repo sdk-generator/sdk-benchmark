@@ -1,0 +1,9 @@
+ok	SENT
+age_type	REFUSED at build (sent=0): TypeError: Cannot assign string to property Bench\Users\Types\NewUser::$age of type ?int
+age_max	SENT
+age_str	SENT
+name_len	SENT
+email_pattern	SENT
+role_enum	SENT
+tags_max	SENT
+name_missing	REFUSED at build (sent=0): TypeError: Cannot assign null to property Bench\Users\Types\NewUser::$name of type string

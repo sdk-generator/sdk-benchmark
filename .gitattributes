@@ -8,3 +8,5 @@
 *.lock text eol=lf
 *.csv text eol=lf
 *.txt text eol=lf
+benchmark/commercial/results/**/fixtures/** -text
+benchmark/commercial/results/**/install-locks/** -text

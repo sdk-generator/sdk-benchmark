@@ -19,7 +19,15 @@ try {
         $c = new Val\Configuration(); $c->httpClient = $http; $c->baseUrl = 'https://api.example.test/v1';
         $api = Val\Client::connect($c)->resource(Val\Resources\Users::class);
         $u = new Val\DTOs\NewUser();
-        foreach ($v as $k => $x) { $u->{$k} = match ($k) { 'role' => Val\Enums\Role::tryFrom($x) ?? $x, 'tags' => new Val\Collections\StringCollection($x), default => $x }; }
+        $roleType = (new ReflectionProperty($u, 'role'))->getType()->getName();
+        $tagsType = (new ReflectionProperty($u, 'tags'))->getType()->getName();
+        foreach ($v as $k => $x) {
+            $u->{$k} = match ($k) {
+                'role' => $roleType::tryFrom($x) ?? $x,
+                'tags' => new $tagsType($x),
+                default => $x,
+            };
+        }
         $stage = 'send'; $api->post($u);
     } elseif ($tool === 'oag') {
         $api = new OpenAPI\Client\Api\UsersApi($http, (new OpenAPI\Client\Configuration())->setHost('https://api.example.test/v1'));

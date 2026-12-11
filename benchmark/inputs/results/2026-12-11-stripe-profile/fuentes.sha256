@@ -1,0 +1,6 @@
+ffb9f0f00501fe03a4604935b35fc33a6b59b2556bd1b3b9aa88f172836fbe91  sdk-runtime/src/Model.php
+06a64cf89607300ecd093ec9d6d60894c84824f60b1b77206749029c2642d929  sdk-runtime/src/DTO.php
+9217763e089867f0fdef84dc0bcf76925a7976f2d4537574e6418936218a18ff  sdk-runtime/src/Wire.php
+11ae76ca8c46edfe5db00276a46f0b8b21be36df9d359d612653c786f8bb9732  sdk-runtime/src/FormBody.php
+47671d9347f5b17383a64e55b361db6f41755514122d532ca3e400f816cb174a  sdk-runtime/src/Hydrator.php
+9e174590cb24cc8dfcb881e4e7f1d3b96a10817f9055113c07772e8773ab4200  sdk-generator/src/Generation/PhpContractEmitter.php

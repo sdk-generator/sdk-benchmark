@@ -2,6 +2,10 @@
 
 Generator comparisons and historical measurements. See the [suite index](../README.md) for all components. Keep this page and the pages it lists in step: when a number changes, rerun the benchmark that produces it and update every place in the last column of the first table.
 
+## Commercial rerun, 2026-12-11
+
+[Results, raw samples and reproducible commands](commercial/results/2026-12-11/REPORT.md) for Stripe, Casafari, PokeAPI, Wikimedia and met.no, with OpenAPI Generator 7.26.0 and Fern PHP 2.31.5 where applicable. The report includes small-API startup, generation cost and the measured changes against our published packages.
+
 ## Integrated Stripe candidate, 2026-12-10
 
 The [integration benchmark](inputs/results/2026-12-10-stripe-integration/REPORT.md) compares the published and integrated SDK in 1,440 fresh PHP processes. The [recipe](inputs/stripe-integration/README.md) runs one customer and a list of 50.
