@@ -1,0 +1,30 @@
+
+### pokemon (median of 18)
+
+| | oag | fern | ours |
+|---|---:|---:|---:|
+| init_ms | 2.9 | 2.75 | 0.58 |
+| first_call_ms | 12.77 | 11.11 | 8.3 |
+| us_per_call | 6732.55 | 7844.95 | 2552.85 |
+| cpu_us_per_call | 6727.8 | 7844.7 | 2552.7 |
+| mem_after_init_kib | 4812 | 4861 | 3846 |
+| mem_growth_kib | 4 | 4 | 4 |
+| php_peak_kib | 14403 | 10260 | 9772 |
+| php_peak_alloc_kib | 16384 | 12288 | 12288 |
+| rss_peak_kib | 44466 | 40672 | 40134 |
+| files_loaded | 57 | 86 | 94 |
+
+### list (median of 18)
+
+| | oag | fern | ours |
+|---|---:|---:|---:|
+| init_ms | 3.09 | 2.76 | 0.75 |
+| first_call_ms | 2.42 | 1.9 | 3.39 |
+| us_per_call | 53.95 | 63.4 | 46.2 |
+| cpu_us_per_call | 53.95 | 63.45 | 46.3 |
+| mem_after_init_kib | 2169 | 2218 | 1258 |
+| mem_growth_kib | 66 | 4 | 4 |
+| php_peak_kib | 3502 | 2776 | 2511 |
+| php_peak_alloc_kib | 4096 | 4096 | 4096 |
+| rss_peak_kib | 32852 | 31998 | 31624 |
+| files_loaded | 29 | 58 | 53 |

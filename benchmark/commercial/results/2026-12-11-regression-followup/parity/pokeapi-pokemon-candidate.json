@@ -1,0 +1,1 @@
+{"request":["GET","https:\/\/pokeapi.co\/api\/v2\/pokemon\/25\/",{"accept":["application\/json"],"host":["pokeapi.co"],"user-agent":["GuzzleHttp\/7"]},""],"value":"pikachu","fixture_sha256":"95104be535677e22df45b41e467f75dca4d85347e6f669784bc5290204599f48"}

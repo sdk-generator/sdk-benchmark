@@ -1,0 +1,21 @@
+{
+  "pokeapi-list": {
+    "paired_blocks": 40,
+    "before": "released",
+    "after": "corrected",
+    "client_first_ms": {
+      "medians": {
+        "original-integration": 1.6129885000000002,
+        "candidate": 1.64352,
+        "corrected": 1.6128435,
+        "typed-rules-lazy": 1.6156325,
+        "released": 1.669427
+      },
+      "percent_vs_released": -3.3893964815472577,
+      "percent_interval_95": [
+        -7.326543356203731,
+        -0.5660172724322962
+      ]
+    }
+  }
+}

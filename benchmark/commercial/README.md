@@ -46,6 +46,19 @@ python3 benchmark/commercial/summarize.py /bench/results/public-1 /bench/results
   /bench/results/stripe /bench/results/cold /bench/results/generation
 ```
 
+For targeted comparisons, name the generated SDK subdirectories in PUBLIC_VARIANTS and the operations in PUBLIC_WORKLOADS. In the follow-up, the published SDK, previous candidate and corrected SDK occupy released, candidate and corrected under each API directory.
+
+```sh
+PUBLIC_VARIANTS='released candidate corrected' PUBLIC_WORKLOADS='pokeapi/pokemon casafari/types wikimedia/article' \
+  RUNS=36 bash benchmark/commercial/replay.sh public /bench/results/targeted
+python3 benchmark/commercial/summarize.py --compare released corrected /bench/results/targeted
+WIKIMEDIA_RESPONSE_PATH=/bench/commercial/upstream/wikimedia/answers/article.json \
+  WIKIMEDIA_CANDIDATE_DIR=/bench/commercial/wikimedia/corrected \
+  bash benchmark/commercial/wikimedia-probe/run-control.sh 1 36 native
+```
+
+[Follow-up measurements and attribution](results/2026-12-11-regression-followup/REPORT.md)
+
 For the Fern comparison, set WORK to a directory with ours, oag, fern/sdks/php and answers in the layout used by run-pokeapi.sh. It can point to the existing SDK installations.
 
 ```sh

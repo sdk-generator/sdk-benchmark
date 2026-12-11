@@ -1,5 +1,7 @@
 # Commercial benchmark rerun, 2026-12-11
 
+The [regression follow-up](../2026-12-11-regression-followup/REPORT.md) records the corrected build and the native-constructor comparison for Wikimedia.
+
 ## Variants and method
 
 | Variant | Generator | Runtime | typed-array |

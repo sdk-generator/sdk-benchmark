@@ -29,7 +29,7 @@ record_size() {
 case "$kind" in
 stripe)
     root=${STRIPE_SDKS:-/bench/sdk}
-    dirs=(B D oag-stripe)
+    dirs=(B "${STRIPE_CANDIDATE_DIR:-D}" oag-stripe)
     for i in 0 1 2; do
         record_size "${variants[$i]}" "$root/${dirs[$i]}" stripe
     done
@@ -60,23 +60,38 @@ stripe)
     ;;
 public)
     root=${PUBLIC_SDKS:-/bench/commercial}
-    for workload in pokeapi/pokemon pokeapi/list wikimedia/top wikimedia/article metno/compact metno/complete casafari/types casafari/location; do
+    read -r -a variants <<< "${PUBLIC_VARIANTS:-released candidate oag}"
+    read -r -a workloads <<< "${PUBLIC_WORKLOADS:-pokeapi/pokemon pokeapi/list wikimedia/top wikimedia/article metno/compact metno/complete casafari/types casafari/location}"
+    variant_count=${#variants[@]}
+    if (( variant_count < 2 )); then
+        echo 'Pass at least two public variants' >&2
+        exit 2
+    fi
+    declare -A sized
+    for workload in "${workloads[@]}"; do
         api=${workload%/*}; scenario=${workload#*/}
         if [[ $api == casafari ]]; then script=bench-casafari.php; arguments=(); else script=bench-api.php; arguments=("$api"); fi
         for ((block=0; block<runs; block++)); do
-            for i in ${orders[block%6]}; do
-                variant=${variants[$i]}
+            for ((position=0; position<variant_count; position++)); do
+                # Rotate and reverse the order so every variant runs in each position.
+                if (( block / variant_count % 2 == 0 )); then
+                    index=$(( (block + position) % variant_count ))
+                else
+                    index=$(( (block + variant_count - position) % variant_count ))
+                fi
+                variant=${variants[$index]}
                 tool=ours; if [[ $variant == oag ]]; then tool=oag; fi
                 AUTOLOAD="$root/$api/$variant/vendor/autoload.php" ANSWERS="$root/upstream/$api/answers" \
                     php "${plain[@]}" "$suite/runtime/audit/$script" "${arguments[@]}" "$tool" "$scenario" "${CALLS:-100}" |
-                    sed "s/^{/{\"block\":$block,\"variant\":\"$variant\",/"
+                    sed "s/^{/{\"block\":$block,\"position\":$position,\"variant\":\"$variant\",/"
             done
         done > "$out/$api-$scenario.jsonl"
-    done
-    for api in pokeapi wikimedia metno casafari; do
-        for variant in "${variants[@]}"; do
-            record_size "$variant" "$root/$api/$variant" "$api"
-        done
+        if [[ ! -v sized[$api] ]]; then
+            for variant in "${variants[@]}"; do
+                record_size "$variant" "$root/$api/$variant" "$api"
+            done
+            sized[$api]=1
+        fi
     done
     ;;
 *)

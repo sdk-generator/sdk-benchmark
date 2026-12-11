@@ -1,0 +1,1 @@
+{"request":["GET","https:\/\/wikimedia.org\/api\/rest_v1\/metrics\/pageviews\/per-article\/en.wikipedia\/all-access\/user\/Albert_Einstein\/daily\/20240101\/20240131",{"accept":["application\/json"],"host":["wikimedia.org"],"user-agent":["GuzzleHttp\/7"]},""],"value":31,"fixture_sha256":"c92185ae8aacf282065e1fee85139f2a1c9947e673918a7e5eee07c66af5ded0"}

@@ -1,0 +1,3 @@
+{"tool":"ours","init_ms":0.827,"first_ms":4.197,"second_ms":0.106,"process_ms":7.294,"mem_kb":1421,"peak_kb":2434,"files":75}
+{"tool":"ours","init_ms":0.689,"first_ms":3.741,"second_ms":0.113,"process_ms":6.571,"mem_kb":1306,"peak_kb":2354,"files":74}
+{"tool":"oag","init_ms":96.072,"first_ms":2.733,"second_ms":0.08,"process_ms":100.989,"mem_kb":28753,"peak_kb":67726,"files":50}

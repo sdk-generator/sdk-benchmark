@@ -21,19 +21,13 @@ $answers = rtrim(($argv[6] ?? null) ?: getenv('ANSWERS') ?: throw new RuntimeExc
 $body = file_get_contents("$answers/$scenario.json") ?: throw new RuntimeException("Missing $scenario.json");
 $sent = json_decode($body, true, 512, JSON_THROW_ON_ERROR);
 
-/** Builds path parameters for either the published DTO constructor or the candidate named arguments. */
-$build = static function (string $class, array $values): object {
+/** Build each SDK's published path input shape. The benchmark supplies the enum types for the pinned contract. */
+$build = static function (string $class, array $values, array $enums): object {
     if (is_subclass_of($class, \SDKGenerator\Runtime\DTO::class)) {
         return new $class((object) $values);
     }
-    foreach ((new ReflectionMethod($class, '__construct'))->getParameters() as $parameter) {
-        $type = $parameter->getType();
-        foreach ($type instanceof ReflectionUnionType ? $type->getTypes() : [$type] as $option) {
-            $name = $parameter->getName();
-            if ($option instanceof ReflectionNamedType && enum_exists($option->getName()) && is_string($values[$name] ?? null)) {
-                $values[$name] = $option->getName()::from($values[$name]);
-            }
-        }
+    foreach ($enums as $field => $enum) {
+        $values[$field] = $enum::from($values[$field]);
     }
     return new $class(...$values);
 };
@@ -102,11 +96,15 @@ switch ("$api/$scenario") {
             $connection = $ours('WikimediaSDK');
             if ($top) {
                 $resource = $connection->resource(WikimediaSDK\Resources\Metrics\Pageviews\Top\ByProject\ByAccess\ByYear\ByMonth::class);
-                $ids = $build(WikimediaSDK\PathParams\Metrics\Pageviews\Top\ByProject\ByAccess\ByYear\ByMonth\ByDay::class, ['project' => 'en.wikipedia', 'access' => 'all-access', 'year' => '2024', 'month' => '01', 'day' => 'all-days']);
+                $ids = $build(WikimediaSDK\PathParams\Metrics\Pageviews\Top\ByProject\ByAccess\ByYear\ByMonth\ByDay::class, ['project' => 'en.wikipedia', 'access' => 'all-access', 'year' => '2024', 'month' => '01', 'day' => 'all-days'], ['access' => WikimediaSDK\Enums\AccessEnum::class]);
                 $call = static fn () => $resource->getByDay($ids);
             } else {
                 $resource = $connection->resource(WikimediaSDK\Resources\Metrics\Pageviews\PerArticle\ByProject\ByAccess\ByAgent\ByArticle\ByGranularity\ByStart::class);
-                $ids = $build(WikimediaSDK\PathParams\Metrics\Pageviews\PerArticle\ByProject\ByAccess\ByAgent\ByArticle\ByGranularity\ByStart\ByEnd::class, ['project' => 'en.wikipedia', 'access' => 'all-access', 'agent' => 'user', 'article' => 'Albert_Einstein', 'granularity' => 'daily', 'start' => '20240101', 'end' => '20240131']);
+                $ids = $build(WikimediaSDK\PathParams\Metrics\Pageviews\PerArticle\ByProject\ByAccess\ByAgent\ByArticle\ByGranularity\ByStart\ByEnd::class, ['project' => 'en.wikipedia', 'access' => 'all-access', 'agent' => 'user', 'article' => 'Albert_Einstein', 'granularity' => 'daily', 'start' => '20240101', 'end' => '20240131'], [
+                    'access' => WikimediaSDK\Enums\AccessEnum::class,
+                    'agent' => WikimediaSDK\Enums\Agent\ArticleByGranularityByStartByEndEnum::class,
+                    'granularity' => WikimediaSDK\Enums\Granularity\TypeByGranularityByStartByEndEnum::class,
+                ]);
                 $call = static fn () => $resource->getByEnd($ids);
             }
             $read = $top ? static fn ($m) => count($m->items[0]->articles) : static fn ($m) => count($m->items);

@@ -1,0 +1,1 @@
+{"request":["GET","https:\/\/api.met.no\/weatherapi\/locationforecast\/2.0\/compact?lat=41.39&lon=2.17",{"accept":["application\/json;charset=UTF-8"],"host":["api.met.no"],"user-agent":["GuzzleHttp\/7"]},""],"value":90,"fixture_sha256":"c4522b954c70c1e8f1dcfcb11f84ae39f52fe6fc527e6d83d26939859ecb4c32"}
