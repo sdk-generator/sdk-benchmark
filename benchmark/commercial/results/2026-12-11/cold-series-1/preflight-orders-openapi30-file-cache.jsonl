@@ -1,0 +1,3 @@
+{"tool":"ours","spec":"orders-openapi30","init_ms":2.395,"first_ms":10.708,"second_ms":0.118,"process_ms":20.581,"files_init":9,"files_first":37}
+{"tool":"ours","spec":"orders-openapi30","init_ms":2.357,"first_ms":10.782,"second_ms":0.121,"process_ms":21.013,"files_init":9,"files_first":36}
+{"tool":"oag","spec":"orders-openapi30","init_ms":1.422,"first_ms":10.314,"second_ms":0.145,"process_ms":20.125,"files_init":3,"files_first":26}

@@ -1,0 +1,4 @@
+452366d92031532edb1d99364a949d76b61f54a5a013a1003a5e436781ccb3c5  typed-array/src/TypedArray.php
+1255657c48ec0e229a24675d0ef3b8709535ff73c35f10c15ca03fd44841951a  typed-array/src/Rules.php
+ad9fcb88c0237e9cc0f585b98b40e8bb02e671e1bb86bd898a7cfabc28fb7a71  sdk-runtime/src/Param.php
+50ccfc97bb15452aee904a855bc167ff132a28f6b5785585524e42c2f2fa81ff  sdk-generator/src/Generation/PhpOperationRequestEmitter.php

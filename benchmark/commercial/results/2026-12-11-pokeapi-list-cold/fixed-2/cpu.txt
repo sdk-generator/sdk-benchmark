@@ -1,0 +1,2 @@
+model name	: Intel(R) Core(TM) Ultra 9 275HX
+Cpus_allowed_list:	6

@@ -1,0 +1,1 @@
+{"request":["GET","https:\/\/pokeapi.co\/api\/v2\/pokemon\/?limit=20",{"accept":["application\/json"],"host":["pokeapi.co"],"user-agent":["GuzzleHttp\/7"]},""],"value":20,"fixture_sha256":"7b9312814574320ee6a7e5aa4675db8b76c407071f8a8e89d7673caf9a13bb90"}

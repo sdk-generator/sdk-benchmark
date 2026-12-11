@@ -1,0 +1,34 @@
+B {'positions': 'line', 'events': 'Time_(10ns) Memory_(bytes)', 'summary': '173035905 3096808'} TOTAL 173058324
+402 0.09 97.55 SDKGenerator\Runtime\ApiClient->executeInputs
+402 0.29 66.55 SDKGenerator\Runtime\Execution\ResponseDecoder::decode
+402 0.08 66.14 SDKGenerator\Runtime\JsonHydrator::decode
+402 6.88 60.17 SDKGenerator\Runtime\Hydrator::models
+160800 10.07 38.97 StripeSDK\DTOs\Customer->assignMember
+20100 1.8 25.75 SDKGenerator\Runtime\Model->assignMember
+402 0.93 0.93 php::json_decode
+C {'positions': 'line', 'events': 'Time_(10ns) Memory_(bytes)', 'summary': '200364636 3086984'} TOTAL 200393460
+402 0.13 97.69 SDKGenerator\Runtime\ApiClient->executeInputs
+402 0.61 70.78 SDKGenerator\Runtime\Execution\ResponseDecoder::decode
+402 0.1 70.13 SDKGenerator\Runtime\JsonHydrator::decode
+402 6.05 64.21 SDKGenerator\Runtime\Hydrator::models
+160800 9.61 45.52 StripeSDK\DTOs\Customer->assignMember
+20100 3.78 33.37 SDKGenerator\Runtime\DTO->assignMember
+20100 3.2 27.08 SDKGenerator\Runtime\Model->assignMember
+40200 3.44 4.04 SDKGenerator\Runtime\Model->propertyFor
+40200 0.27 0.27 SDKGenerator\Runtime\Wire::property
+40603 0.21 0.21 SDKGenerator\Runtime\Wire::names
+402 0.32 0.32 TypedArray\TypedArray->checkTypes
+402 0.15 0.58 TypedArray\TypedArray->__construct
+402 0.04 0.05 TypedArray\TypedArray->validateExpectedType
+402 0.84 0.84 php::json_decode
+D {'positions': 'line', 'events': 'Time_(10ns) Memory_(bytes)', 'summary': '171111003 3083272'} TOTAL 171151226
+402 0.23 98.05 SDKGenerator\Runtime\ApiClient->executeInputs
+402 0.35 63.84 SDKGenerator\Runtime\Execution\ResponseDecoder::decode
+402 0.1 63.45 SDKGenerator\Runtime\JsonHydrator::decode
+402 6.29 56.02 SDKGenerator\Runtime\Hydrator::models
+160800 12.76 34.25 StripeSDK\DTOs\Customer->assignMember
+402 0.01 0.01 SDKGenerator\Runtime\Wire::names
+402 0.11 0.11 TypedArray\TypedArray->checkTypes
+402 0.09 0.34 TypedArray\TypedArray->__construct
+402 0.05 0.06 TypedArray\TypedArray->validateExpectedType
+402 1.11 1.11 php::json_decode

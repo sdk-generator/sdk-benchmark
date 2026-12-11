@@ -1,0 +1,103 @@
+{
+  "captured_utc": "2026-12-10T23:46:49+00:00",
+  "workflow": "sdk-benchmark/.github/workflows/audit-apis.yml",
+  "cases": "3 public APIs and the pinned Casafari contract. Casafari fixtures are synthetic in bench-casafari.php.",
+  "files": {
+    "pokeapi/openapi.yml": {
+      "size_bytes": 325402,
+      "sha256": "497e8c4aec10e259a93c5c61f79daf418cee65c1f5e1c748ce1e4cc7c4a7805c",
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/280fe87bf834e40dfc9bd72c7620d416c5bcbff5/openapi.yml",
+      "effective_url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/280fe87bf834e40dfc9bd72c7620d416c5bcbff5/openapi.yml",
+      "http": 200,
+      "downloaded_utc": "2026-12-10T23:46:46+00:00"
+    },
+    "pokeapi/answers/pokemon.json": {
+      "size_bytes": 350806,
+      "sha256": "95104be535677e22df45b41e467f75dca4d85347e6f669784bc5290204599f48",
+      "url": "https://pokeapi.co/api/v2/pokemon/25/",
+      "effective_url": "https://pokeapi.co/api/v2/pokemon/25/",
+      "http": 200,
+      "downloaded_utc": "2026-12-10T23:46:46+00:00"
+    },
+    "pokeapi/answers/list.json": {
+      "size_bytes": 1417,
+      "sha256": "7b9312814574320ee6a7e5aa4675db8b76c407071f8a8e89d7673caf9a13bb90",
+      "url": "https://pokeapi.co/api/v2/pokemon/?limit=20",
+      "effective_url": "https://pokeapi.co/api/v2/pokemon/?limit=20",
+      "http": 200,
+      "downloaded_utc": "2026-12-10T23:46:46+00:00"
+    },
+    "metno/swagger.json": {
+      "size_bytes": 18341,
+      "sha256": "c0c32a5bcff572ec98789173eb9fb0ecf4526763a6d49a341f20c65f571e2550",
+      "url": "https://api.met.no/weatherapi/locationforecast/2.0/swagger",
+      "effective_url": "https://api.met.no/weatherapi/locationforecast/2.0/swagger",
+      "http": 200,
+      "downloaded_utc": "2026-12-10T23:46:46+00:00"
+    },
+    "metno/answers/compact.json": {
+      "size_bytes": 40040,
+      "sha256": "c4522b954c70c1e8f1dcfcb11f84ae39f52fe6fc527e6d83d26939859ecb4c32",
+      "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=41.39&lon=2.17",
+      "effective_url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=41.39&lon=2.17",
+      "http": 200,
+      "downloaded_utc": "2026-12-10T23:46:46+00:00"
+    },
+    "metno/answers/complete.json": {
+      "size_bytes": 62302,
+      "sha256": "405baab9ec1fd3b164f1d913c84e46f13b78885d200e4ad17f43167156f6f6eb",
+      "url": "https://api.met.no/weatherapi/locationforecast/2.0/complete?lat=41.39&lon=2.17",
+      "effective_url": "https://api.met.no/weatherapi/locationforecast/2.0/complete?lat=41.39&lon=2.17",
+      "http": 200,
+      "downloaded_utc": "2026-12-10T23:46:46+00:00"
+    },
+    "wikimedia/swagger.json": {
+      "size_bytes": 139093,
+      "sha256": "e9ea0bb1dc8e936c08eab2b20542189155df1934b3679563a769c6ad6cf9b333",
+      "url": "https://api.apis.guru/v2/specs/wikimedia.org/1.0.0/swagger.json",
+      "effective_url": "https://api.apis.guru/v2/specs/wikimedia.org/1.0.0/swagger.json",
+      "http": 200,
+      "downloaded_utc": "2026-12-10T23:46:46+00:00"
+    },
+    "wikimedia/answers/top.json": {
+      "size_bytes": 56917,
+      "sha256": "43b3dd9271ae7c134bfeba56a1ced4bd267c1751782a00e263dbdc33ba6a69cb",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2024/01/all-days",
+      "effective_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2024/01/all-days",
+      "http": 200,
+      "downloaded_utc": "2026-12-10T23:46:46+00:00"
+    },
+    "wikimedia/answers/article.json": {
+      "size_bytes": 4754,
+      "sha256": "c92185ae8aacf282065e1fee85139f2a1c9947e673918a7e5eee07c66af5ded0",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Albert_Einstein/daily/20240101/20240131",
+      "effective_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Albert_Einstein/daily/20240101/20240131",
+      "http": 200,
+      "downloaded_utc": "2026-12-10T23:46:46+00:00"
+    },
+    "openapi-generator-cli-7.26.0.jar": {
+      "size_bytes": 33737249,
+      "sha256": "1760050094997b9cc790cc1350be095f15da8c08a996b184d3eadc4ccda5e35e",
+      "url": "https://repo.maven.apache.org/maven2/org/openapitools/openapi-generator-cli/7.26.0/openapi-generator-cli-7.26.0.jar",
+      "effective_url": "https://repo.maven.apache.org/maven2/org/openapitools/openapi-generator-cli/7.26.0/openapi-generator-cli-7.26.0.jar",
+      "http": 200,
+      "downloaded_utc": "2026-12-10T23:46:49+00:00",
+      "verified_maven_sha1": "b96b148fcf482808037f68fbad99cb4d7e65d40b"
+    },
+    "openapi-generator-cli-7.26.0.jar.sha1": {
+      "size_bytes": 40,
+      "sha256": "52e710385d3d56cb8e5b94789c21e0af51aede4c76e99a526dabbc5b3cb92382",
+      "url": "https://repo.maven.apache.org/maven2/org/openapitools/openapi-generator-cli/7.26.0/openapi-generator-cli-7.26.0.jar.sha1",
+      "effective_url": "https://repo.maven.apache.org/maven2/org/openapitools/openapi-generator-cli/7.26.0/openapi-generator-cli-7.26.0.jar.sha1",
+      "http": 200,
+      "downloaded_utc": "2026-12-10T23:46:46+00:00"
+    },
+    "casafari/openapi.json": {
+      "size_bytes": 464078,
+      "sha256": "ca7c4f6b7c55c7145dcab3328e99070847216ecb5d3fed52a5f40a81a7362ebc",
+      "repo": "sdk-generator/casafari-sdk",
+      "revision": "6e100b6f335445c99b9a2f065ad3e20353594e93",
+      "repository_path": "contract/openapi.json"
+    }
+  }
+}

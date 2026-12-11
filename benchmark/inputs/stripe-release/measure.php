@@ -25,14 +25,16 @@ if (!mkdir("$out/cache")) {
 /** Linux hrtime uses the same monotonic clock in the parent and fresh CLI child. */
 function sample(string $variant, array $flags, bool $verify): array
 {
+    $callScript = getenv('STRIPE_BENCH_CALL') ?: __DIR__ . '/call.php';
+    $directories = array_combine(VARIANTS, explode(',', getenv('STRIPE_SDK_DIRECTORIES') ?: 'A,B,C'));
     $command = [PHP_BINARY, '-d', 'memory_limit=128M'];
     foreach ($flags as $flag) {
         array_push($command, '-d', $flag);
     }
     array_push(
         $command,
-        __DIR__ . '/call.php',
-        "/bench/sdk/$variant/vendor/autoload.php",
+        $callScript,
+        "/bench/sdk/{$directories[$variant]}/vendor/autoload.php",
         $verify ? 'verify' : 'measure',
         (string) WARM_CALLS
     );

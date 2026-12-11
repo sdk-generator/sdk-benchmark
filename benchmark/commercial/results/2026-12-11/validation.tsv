@@ -1,0 +1,27 @@
+released	ok	SENT
+released	age_type	REFUSED at build (sent=0): TypeError: Val\DTOs\NewUser::$age::set(): Argument #1 ($value) must be of type int, string given, called in /suite/benchm
+released	age_max	REFUSED at build (sent=0): UnexpectedValueException: Validation maximum failed at Val\DTOs\NewUser::age (limit 150).
+released	age_str	REFUSED at build (sent=0): TypeError: Val\DTOs\NewUser::$age::set(): Argument #1 ($value) must be of type int, string given, called in /suite/benchm
+released	name_len	REFUSED at build (sent=0): UnexpectedValueException: Validation maxLength failed at Val\DTOs\NewUser::name (limit 50).
+released	email_pattern	REFUSED at build (sent=0): UnexpectedValueException: Validation pattern failed at Val\DTOs\NewUser::email (limit '^[^@]+@[^@]+$').
+released	role_enum	REFUSED at build (sent=0): TypeError: Cannot assign string to property Val\DTOs\NewUser::$role of type Val\Enums\Role
+released	tags_max	REFUSED at build (sent=0): UnexpectedValueException: Validation maxItems failed at Val\DTOs\NewUser::tags (limit 3).
+released	name_missing	SENT
+candidate	ok	SENT
+candidate	age_type	REFUSED at build (sent=0): TypeError: Val\DTOs\NewUser::$age::set(): Argument #1 ($value) must be of type int, string given, called in /suite/benchm
+candidate	age_max	REFUSED at build (sent=0): UnexpectedValueException: Validation maximum failed at Val\DTOs\NewUser::age (limit 150).
+candidate	age_str	REFUSED at build (sent=0): TypeError: Val\DTOs\NewUser::$age::set(): Argument #1 ($value) must be of type int, string given, called in /suite/benchm
+candidate	name_len	REFUSED at build (sent=0): UnexpectedValueException: Validation maxLength failed at Val\DTOs\NewUser::name (limit 50).
+candidate	email_pattern	REFUSED at build (sent=0): UnexpectedValueException: Validation pattern failed at Val\DTOs\NewUser::email (limit '^[^@]+@[^@]+$').
+candidate	role_enum	REFUSED at build (sent=0): TypeError: Cannot assign string to property Val\DTOs\NewUser::$role of type Val\Enums\RoleEnum
+candidate	tags_max	REFUSED at build (sent=0): UnexpectedValueException: Validation maxItems failed at Val\DTOs\NewUser::tags (limit 3).
+candidate	name_missing	SENT
+oag	ok	SENT
+oag	age_type	REFUSED at build (sent=0): InvalidArgumentException: invalid value for $age when calling NewUser., must be smaller than or equal to 150.
+oag	age_max	REFUSED at build (sent=0): InvalidArgumentException: invalid value for $age when calling NewUser., must be smaller than or equal to 150.
+oag	age_str	SENT
+oag	name_len	REFUSED at build (sent=0): InvalidArgumentException: invalid length for $name when calling NewUser., must be smaller than or equal to 50.
+oag	email_pattern	REFUSED at build (sent=0): InvalidArgumentException: invalid value for $email when calling NewUser., must conform to the pattern /^[^@]+@[^@]+$/.
+oag	role_enum	REFUSED at send (sent=0): InvalidArgumentException: Invalid value for enum '\OpenAPI\Client\Model\Role', must be one of: 'admin', 'user'
+oag	tags_max	REFUSED at build (sent=0): InvalidArgumentException: invalid value for $tags when calling NewUser., number of items must be less than or equal to 3.
+oag	name_missing	SENT
