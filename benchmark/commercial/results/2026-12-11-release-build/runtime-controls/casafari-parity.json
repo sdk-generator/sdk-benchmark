@@ -1,0 +1,10 @@
+{
+    "variants": [
+        "released",
+        "corrected",
+        "final"
+    ],
+    "fixture_sha256": "0aa511cc0fa6643eb15c2eece4844014a865a498173d4110a6429bddc0f165bd",
+    "request_sha256": "8a1743a1efe144ee4757555f7ec7931fa27658e38f229339dbf044f078889afd",
+    "hydrated_response_sha256": "bc18e44737bdf6754158c4443072f297211cff7fbfd058d12e66e553d31167ca"
+}

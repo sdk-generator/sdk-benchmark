@@ -1,0 +1,156 @@
+{
+  "identity": [
+    "[\"GET\", \"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Albert_Einstein/daily/20240101/20240131\", {\"accept\": [\"application/json\"], \"host\": [\"wikimedia.org\"], \"user-agent\": [\"GuzzleHttp/7\"]}, \"\"]",
+    "f0150ea204c56f9df20f66ca8ec1f5d3034fae883f236c833c0c85202372f46c"
+  ],
+  "comparison": {
+    "plain": {
+      "1": {
+        "('candidate', 'native')": {
+          "series_blocks": 36,
+          "base_ms": 3.6136559999999998,
+          "candidate_ms": 3.578641,
+          "delta_percent": -0.9689632881491606,
+          "interval_percent": [
+            -3.087386358206745,
+            0.24790428058347747
+          ],
+          "phases_ms": {
+            "('released', 'compat')": {
+              "client setup": 0.539626,
+              "path parameters": 0.559995,
+              "first call": 2.516837
+            },
+            "('candidate', 'native')": {
+              "client setup": 0.5283295,
+              "path parameters": 0.2364085,
+              "first call": 2.801997
+            }
+          }
+        }
+      },
+      "2": {
+        "('candidate', 'native')": {
+          "series_blocks": 36,
+          "base_ms": 3.6208015,
+          "candidate_ms": 3.5707519999999997,
+          "delta_percent": -1.3822768246201877,
+          "interval_percent": [
+            -2.7178242192211988,
+            0.6567377679739006
+          ],
+          "phases_ms": {
+            "('released', 'compat')": {
+              "client setup": 0.534911,
+              "path parameters": 0.5660625,
+              "first call": 2.4952835
+            },
+            "('candidate', 'native')": {
+              "client setup": 0.5291355,
+              "path parameters": 0.236763,
+              "first call": 2.7987565
+            }
+          }
+        }
+      },
+      "pooled": {
+        "('candidate', 'native')": {
+          "series_blocks": 72,
+          "base_ms": 3.6185739999999997,
+          "candidate_ms": 3.578641,
+          "delta_percent": -1.1035562627708995,
+          "interval_percent": [
+            -2.3521967946803706,
+            -0.02671403252343385
+          ],
+          "phases_ms": {
+            "('released', 'compat')": {
+              "client setup": 0.537687,
+              "path parameters": 0.5614305,
+              "first call": 2.507534
+            },
+            "('candidate', 'native')": {
+              "client setup": 0.528878,
+              "path parameters": 0.2365965,
+              "first call": 2.801997
+            }
+          }
+        }
+      }
+    },
+    "filecache": {
+      "1": {
+        "('candidate', 'native')": {
+          "series_blocks": 36,
+          "base_ms": 1.575962,
+          "candidate_ms": 1.504297,
+          "delta_percent": -4.547381218582691,
+          "interval_percent": [
+            -8.142175768418578,
+            -1.4987083118970679
+          ],
+          "phases_ms": {
+            "('released', 'compat')": {
+              "client setup": 0.215195,
+              "path parameters": 0.250629,
+              "first call": 1.0760565
+            },
+            "('candidate', 'native')": {
+              "client setup": 0.205104,
+              "path parameters": 0.140228,
+              "first call": 1.1607265
+            }
+          }
+        }
+      },
+      "2": {
+        "('candidate', 'native')": {
+          "series_blocks": 36,
+          "base_ms": 1.5360844999999999,
+          "candidate_ms": 1.4892435000000002,
+          "delta_percent": -3.049376515419544,
+          "interval_percent": [
+            -6.294270564971638,
+            -1.2561448649532614
+          ],
+          "phases_ms": {
+            "('released', 'compat')": {
+              "client setup": 0.21328,
+              "path parameters": 0.250442,
+              "first call": 1.057003
+            },
+            "('candidate', 'native')": {
+              "client setup": 0.203912,
+              "path parameters": 0.1388325,
+              "first call": 1.11968
+            }
+          }
+        }
+      },
+      "pooled": {
+        "('candidate', 'native')": {
+          "series_blocks": 72,
+          "base_ms": 1.547438,
+          "candidate_ms": 1.4980959999999999,
+          "delta_percent": -3.188625327799899,
+          "interval_percent": [
+            -5.199818467113428,
+            -1.999622591815152
+          ],
+          "phases_ms": {
+            "('released', 'compat')": {
+              "client setup": 0.2137755,
+              "path parameters": 0.2504635,
+              "first call": 1.0636475
+            },
+            "('candidate', 'native')": {
+              "client setup": 0.2044285,
+              "path parameters": 0.1395305,
+              "first call": 1.1384455
+            }
+          }
+        }
+      }
+    }
+  }
+}
