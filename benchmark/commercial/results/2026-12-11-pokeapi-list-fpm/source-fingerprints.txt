@@ -1,0 +1,15 @@
+released sdk-runtime v2.1.0: 92 source files match tag
+released typed-array 1.4.1: 10 source files match tag
+released composer.lock 3abcb3cac550d3e52c906bdfa6437100256e6b5ef82de0adf212a1d7f4947bd4
+released composer.json 111d983bd64ef27585ab4176dc199bcb1a3af6a838c047b9d72213f3a4f43e1a
+release-build sdk-runtime v3.0.0: 94 source files match tag
+release-build typed-array 1.5.0: 12 source files match tag
+release-build composer.lock cf4274959f6d68e4c4f0c9600882429838fdf8fd912d9b9f05238842d3c2f293
+release-build composer.json 3662685b7db9d8a97a606642d1ff48cc55845fe541f15b561abd947751058ff7
+12 other production packages match lock versions and references for both builds.
+released generated source 71a9928c9b357808e90285287e296c35f7fc5fe58a6bb84dfae39e1dc96f84cc  -
+release-build generated source 7f5f5fb042573fa3f1b6f0915b620eef435c24246decf58e2fc8160569a23bf1  -
+generator 3.0.0 98a04cbaccd83407625f715be877107a7d67782b
+generator 4.0.0 ef11bce32655497d3b58dd112eb067de2f962f0d
+contract SHA256 497e8c4aec10e259a93c5c61f79daf418cee65c1f5e1c748ce1e4cc7c4a7805c
+fixture SHA256 7b9312814574320ee6a7e5aa4675db8b76c407071f8a8e89d7673caf9a13bb90

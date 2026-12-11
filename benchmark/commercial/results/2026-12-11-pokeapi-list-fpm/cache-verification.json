@@ -1,0 +1,94 @@
+{
+  "series-1": {
+    "off": {
+      "paired_blocks": 162,
+      "workers": [
+        21,
+        22
+      ],
+      "first_pair": [
+        "released",
+        "release-build"
+      ],
+      "same_request_and_response_sha256": "64cd6e5e6f8408970075c19967245ff414ff6ed642bdf9327b0572cc22809ce1",
+      "preflight": {
+        "released": {
+          "opcache": false
+        },
+        "release-build": {
+          "opcache": false
+        }
+      }
+    },
+    "shared": {
+      "paired_blocks": 162,
+      "workers": [
+        699,
+        700
+      ],
+      "first_pair": [
+        "released",
+        "release-build"
+      ],
+      "same_request_and_response_sha256": "64cd6e5e6f8408970075c19967245ff414ff6ed642bdf9327b0572cc22809ce1",
+      "preflight": {
+        "released": {
+          "sdk_files_cached": 76,
+          "median_cache_hits_per_request": 77.0,
+          "total_cache_misses": 0
+        },
+        "release-build": {
+          "sdk_files_cached": 76,
+          "median_cache_hits_per_request": 77.0,
+          "total_cache_misses": 0
+        }
+      }
+    }
+  },
+  "series-2": {
+    "off": {
+      "paired_blocks": 162,
+      "workers": [
+        2068,
+        2069
+      ],
+      "first_pair": [
+        "release-build",
+        "released"
+      ],
+      "same_request_and_response_sha256": "64cd6e5e6f8408970075c19967245ff414ff6ed642bdf9327b0572cc22809ce1",
+      "preflight": {
+        "release-build": {
+          "opcache": false
+        },
+        "released": {
+          "opcache": false
+        }
+      }
+    },
+    "shared": {
+      "paired_blocks": 162,
+      "workers": [
+        1390,
+        1391
+      ],
+      "first_pair": [
+        "release-build",
+        "released"
+      ],
+      "same_request_and_response_sha256": "64cd6e5e6f8408970075c19967245ff414ff6ed642bdf9327b0572cc22809ce1",
+      "preflight": {
+        "release-build": {
+          "sdk_files_cached": 76,
+          "median_cache_hits_per_request": 77.0,
+          "total_cache_misses": 0
+        },
+        "released": {
+          "sdk_files_cached": 76,
+          "median_cache_hits_per_request": 77.0,
+          "total_cache_misses": 0
+        }
+      }
+    }
+  }
+}
