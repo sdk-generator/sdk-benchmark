@@ -1,0 +1,91 @@
+{
+  "same_request_and_response_sha256": "64cd6e5e6f8408970075c19967245ff414ff6ed642bdf9327b0572cc22809ce1",
+  "total": {
+    "blocks": 160,
+    "medians": {
+      "released": {
+        "total_us": 3854.832,
+        "cpu_us": 3848.5,
+        "setup_us": 542.995,
+        "query_us": 312.274,
+        "first_us": 2963.249,
+        "explicit_load_us": 0.155
+      },
+      "corrected": {
+        "total_us": 3928.887,
+        "cpu_us": 3926.5,
+        "setup_us": 536.259,
+        "query_us": 193.993,
+        "first_us": 3173.142,
+        "explicit_load_us": 0.151
+      }
+    },
+    "vs_released": {
+      "corrected": {
+        "total_us": {
+          "delta_us": 74.055,
+          "percent": 1.921,
+          "interval_95": [
+            0.697,
+            3.524
+          ],
+          "pairs_faster": 52
+        },
+        "cpu_us": {
+          "delta_us": 78.0,
+          "percent": 2.027,
+          "interval_95": [
+            0.555,
+            3.409
+          ],
+          "pairs_faster": 51
+        }
+      }
+    }
+  },
+  "series": {
+    "loading": {
+      "blocks": 160,
+      "medians": {
+        "released": {
+          "total_us": 3854.832,
+          "cpu_us": 3848.5,
+          "setup_us": 542.995,
+          "query_us": 312.274,
+          "first_us": 2963.249,
+          "explicit_load_us": 0.155
+        },
+        "corrected": {
+          "total_us": 3928.887,
+          "cpu_us": 3926.5,
+          "setup_us": 536.259,
+          "query_us": 193.993,
+          "first_us": 3173.142,
+          "explicit_load_us": 0.151
+        }
+      },
+      "vs_released": {
+        "corrected": {
+          "total_us": {
+            "delta_us": 74.055,
+            "percent": 1.921,
+            "interval_95": [
+              0.697,
+              3.524
+            ],
+            "pairs_faster": 52
+          },
+          "cpu_us": {
+            "delta_us": 78.0,
+            "percent": 2.027,
+            "interval_95": [
+              0.555,
+              3.409
+            ],
+            "pairs_faster": 51
+          }
+        }
+      }
+    }
+  }
+}

@@ -90,6 +90,8 @@ Two series of 16 paired blocks per scenario. The corrected SDK took 8.8% less ti
 
 ### PokeAPI list startup control
 
+A [later cold-start study](../2026-12-11-pokeapi-list-cold/REPORT.md) confirmed and corrected the small residual slowdown in this workload.
+
 The integrated run found a +5.2% cold result. The instrumented profile linked most of the extra time in decoding to loading PHP classes. Query construction and request preparation were faster in the candidate. A model-list construction experiment partially reduced that cold median. [Control samples](ablations/pokeapi-list-control/) · [Instrumented traces](ablations/pokeapi-list-instrumented.jsonl)
 
 A separate 40-block native control in each mode reproduced the slowdown of the original integration without OPcache (4.086 → 4.299 ms, +5.2%, interval +0.3% to +8.4%). The corrected build measured 4.113 ms (+0.7%, interval −4.0% to +4.8%). With warmed file cache, the corrected build measured 1.613 ms versus 1.669 ms published. The experiment moving the typed-array rule methods to a lazily loaded class reduced the file parsed during startup by 25.8%. Its preliminary change against the previous candidate was −2.3% with an interval of −8.3% to +2.8%. The corrected build keeps the same typed-array source. [Original integration and native results](ablations/pokeapi-list-attribution/)

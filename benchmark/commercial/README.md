@@ -57,7 +57,7 @@ WIKIMEDIA_RESPONSE_PATH=/bench/commercial/upstream/wikimedia/answers/article.jso
   bash benchmark/commercial/wikimedia-probe/run-control.sh 1 36 native
 ```
 
-[Follow-up measurements and attribution](results/2026-12-11-regression-followup/REPORT.md)
+[Follow-up measurements and attribution](results/2026-12-11-regression-followup/REPORT.md) · [PokeAPI list startup and final repeat](results/2026-12-11-pokeapi-list-cold/REPORT.md)
 
 For the Fern comparison, set WORK to a directory with ours, oag, fern/sdks/php and answers in the layout used by run-pokeapi.sh. It can point to the existing SDK installations.
 
