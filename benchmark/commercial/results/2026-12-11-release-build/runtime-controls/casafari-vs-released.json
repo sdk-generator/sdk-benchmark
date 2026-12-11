@@ -1,0 +1,70 @@
+{
+  "casafari-types": {
+    "paired_blocks": 32,
+    "before": "released",
+    "after": "final",
+    "warm_wall_us": {
+      "medians": {
+        "released": 101.7,
+        "corrected": 101.05,
+        "final": 102.35,
+        "oag": 129.5
+      },
+      "percent_vs_released": 0.6391347099311551,
+      "percent_interval_95": [
+        -1.5670910871694366,
+        2.561576354679796
+      ]
+    },
+    "warm_cpu_us": {
+      "medians": {
+        "released": 101.65,
+        "corrected": 101.1,
+        "final": 102.35,
+        "oag": 129.55
+      },
+      "percent_vs_released": 0.6886374815543439,
+      "percent_interval_95": [
+        -1.660967269174396,
+        2.5883524141363963
+      ]
+    },
+    "client_first_ms": {
+      "medians": {
+        "released": 3.81,
+        "corrected": 3.875,
+        "final": 3.79,
+        "oag": 3.455
+      },
+      "percent_vs_released": -0.5249343832021025,
+      "percent_interval_95": [
+        -3.9196346832904756,
+        2.624758140449267
+      ]
+    },
+    "first_call_ms": {
+      "released": 3.2,
+      "corrected": 3.3,
+      "final": 3.19,
+      "oag": 2.32
+    },
+    "php_peak_kib": {
+      "released": 2472.0,
+      "corrected": 2492.0,
+      "final": 2467.0,
+      "oag": 2399.0
+    },
+    "rss_peak_kib": {
+      "released": 31660.0,
+      "corrected": 31738.0,
+      "final": 31692.0,
+      "oag": 31592.0
+    },
+    "files_loaded": {
+      "released": 54.0,
+      "corrected": 54.0,
+      "final": 54.0,
+      "oag": 30.0
+    }
+  }
+}

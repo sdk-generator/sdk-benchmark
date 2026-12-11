@@ -22,3 +22,5 @@ COLD_VARIANTS='released release-build' bash benchmark/commercial/pokeapi-list-co
 COLD_VARIANTS='release-build released' bash benchmark/commercial/pokeapi-list-cold/run.sh /out/series-2 162
 python3 benchmark/commercial/pokeapi-list-cold/summarize.py /out/series-1/plain.jsonl /out/series-2/plain.jsonl
 ```
+
+[Casafari and Wikimedia runtime controls](runtime-controls/REPORT.md)

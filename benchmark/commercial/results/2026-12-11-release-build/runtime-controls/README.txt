@@ -1,0 +1,1 @@
+The final treatment keeps the historical generated SDK and dependency resolution. Its runtime and typed-array sources are copied from the verified release build. Composer lock hashes record the original resolution.
