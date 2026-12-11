@@ -1,6 +1,6 @@
 # Benchmarks
 
-Generator comparisons and historical measurements. See the [suite index](../README.md) for all components. Keep this page and the pages it lists in step: when a number changes, rerun the benchmark that produces it and update every place in the last column of the first table.
+Generator comparisons and historical measurements. See the [suite index](../README.md) for all components. The table links to the reports and samples for each scenario. Update the product summaries that cite a result when you publish a new run.
 
 ## Commercial rerun, 2026-12-11
 
@@ -42,19 +42,19 @@ The generation workflow runs [`generation/run.sh`](generation/run.sh) and publis
 
 The [send-path follow-up](inputs/results/2026-12-08-send-path/REPORT.md) isolates and removes unintended model revalidation during requests. After the correction, isolated form preparation is at legacy cost; JSON/query/header and query/header/cookie remain +12.7% and +13.6% in that controlled run. Earlier raw data is preserved.
 
-**Last full run: 2026-12-04**, sdk-generator 1.19.0 and sdk-runtime 1.16.0 against OpenAPI Generator 7.26.0 (`php`, Guzzle, `modern=true`) and Fern 2.31.5 (`fernapi/fern-php-sdk`, CLI 5.238.1).
+The [historical December 4 comparison](#last-results-2026-12-04) used sdk-generator 1.19.0 and sdk-runtime 1.16.0 against OpenAPI Generator 7.26.0 (`php`, Guzzle, `modern=true`) and Fern 2.31.5 (`fernapi/fern-php-sdk`, CLI 5.238.1).
 
 ## What is measured, and where it is published
 
-| Benchmark | Runs on | How to run it | Published in |
+| Benchmark | Runs on | How to run it | Results and references |
 | --- | --- | --- | --- |
-| **Public APIs**: PokeAPI, Wikimedia, met.no against OpenAPI Generator (disk, time per call, memory) | GitHub Actions | sdk-benchmark → Actions → *Audit public APIs* ([`audit-apis.yml`](../.github/workflows/audit-apis.yml)), refs `main` | runtime [README](https://github.com/sdk-generator/sdk-runtime/blob/main/README.md) and [why.md](https://github.com/sdk-generator/sdk-runtime/blob/main/docs/why.md); this [README](../README.md); [CAPABILITIES §8](https://github.com/sdk-generator/sdk-generator/blob/main/docs/CAPABILITIES.md#8-faster-and-lighter-than-openapi-generator); portfolio (sdk-generator and sdk-runtime pages) |
-| **Casafari** against OpenAPI Generator (disk, time, memory, Xdebug profile) | GitHub Actions | sdk-benchmark → Actions → *Audit Casafari* ([`audit-casafari.yml`](../.github/workflows/audit-casafari.yml)) | same places as above |
-| **First call in a fresh process** and a warm call, without and with OPcache (`accounts`, `orders`) | GitHub Actions | sdk-benchmark → Actions → *Audit speed*, `cold` ticked ([`audit-speed.yml`](../.github/workflows/audit-speed.yml)) | runtime why.md («Where a generic generator is the better choice») and [AUDIT.md](https://github.com/sdk-generator/sdk-runtime/blob/main/docs/AUDIT.md); CAPABILITIES §8 |
+| **Public APIs**: PokeAPI, Wikimedia, met.no against OpenAPI Generator (disk, time per call, memory) | GitHub Actions | sdk-benchmark → Actions → *Audit public APIs* ([`audit-apis.yml`](../.github/workflows/audit-apis.yml)), refs `main` | [Public API comparison](commercial/results/2026-12-11/REPORT.md#public-apis) · [Corrected integrated run](commercial/results/2026-12-11-regression-followup/REPORT.md#integrated-replay) · [PokeAPI list startup on the release build](commercial/results/2026-12-11-release-build/REPORT.md) |
+| **Casafari** against OpenAPI Generator (disk, time, memory, Xdebug profile) | GitHub Actions | sdk-benchmark → Actions → *Audit Casafari* ([`audit-casafari.yml`](../.github/workflows/audit-casafari.yml)) | [Public API comparison](commercial/results/2026-12-11/REPORT.md#public-apis) · [Casafari profiling and follow-up](commercial/results/2026-12-11-regression-followup/REPORT.md#casafari) · [Final runtime control](commercial/results/2026-12-11-release-build/runtime-controls/REPORT.md) |
+| **First call in a fresh process** and a warm call (`accounts`, `orders`), without OPcache and with a warmed file cache | GitHub Actions | sdk-benchmark → Actions → *Audit speed*, `cold` ticked ([`audit-speed.yml`](../.github/workflows/audit-speed.yml)) | [Small API startup](commercial/results/2026-12-11/REPORT.md#small-api-startup) · [Historical warm calls and run links](#last-results-2026-12-04) |
 | **Generation** CPU, memory and output size on two synthetic contracts | GitHub Actions, via manual dispatch with a generator ref | *Compare with OpenAPI Generator* ([`compare-openapi-generator.yml`](../.github/workflows/compare-openapi-generator.yml)) → [`generation/run.sh`](generation/run.sh) | the run's artifact `REPORT.md` (a guard, not a published claim) |
-| **Fern and OpenAPI Generator on PokeAPI** (a 350 KB answer, a list of 20, first call) | any machine with PHP 8.4, Java, Node and Docker | [`competitors/setup.sh`](competitors/setup.sh) then [`competitors/run-pokeapi.sh`](competitors/run-pokeapi.sh) | [COMPARISON.md](https://github.com/sdk-generator/sdk-generator/blob/main/docs/COMPARISON.md) §2 and §3 |
-| **Stripe** against OpenAPI Generator (generated size, client + first call, memory) | same | `setup.sh` then [`competitors/run-stripe.sh`](competitors/run-stripe.sh) | COMPARISON §2 and §3; CAPABILITIES §8; this README |
-| **What reaches the API when a model breaks a rule** (ours, Fern, OpenAPI Generator) | same | `setup.sh` then [`competitors/validate.php`](competitors/validate.php) per case | COMPARISON §4 |
+| **Fern and OpenAPI Generator on PokeAPI** (a 350 KB answer, a list of 20, first call) | any machine with PHP 8.4, Java, Node and Docker | [`competitors/setup.sh`](competitors/setup.sh) then [`competitors/run-pokeapi.sh`](competitors/run-pokeapi.sh) | [Fern comparison](commercial/results/2026-12-11/REPORT.md#fern) · [Corrected Fern replay](commercial/results/2026-12-11-regression-followup/REPORT.md#fern-replay) · [Historical timings](#last-results-2026-12-04) |
+| **Stripe** against OpenAPI Generator (generated size, client + first call, memory) | same | `setup.sh` then [`competitors/run-stripe.sh`](competitors/run-stripe.sh) | [Stripe benchmark](commercial/results/2026-12-11/REPORT.md#stripe) · [Startup and list replay](commercial/results/2026-12-11-regression-followup/REPORT.md#integrated-replay) · [Historical timings](#last-results-2026-12-04) |
+| **What reaches the API when a model breaks a rule** (ours, Fern, OpenAPI Generator) | same | `setup.sh` then [`competitors/validate.php`](competitors/validate.php) per case | [Validation](commercial/results/2026-12-11/REPORT.md#validation) · [Validation comparison](https://github.com/sdk-generator/sdk-generator/blob/main/docs/COMPARISON.md#4-what-reaches-the-api-when-you-make-a-mistake-measured) |
 
 Why some run on GitHub and some locally: the workflows compare us with OpenAPI Generator on the same runner, which anyone can rerun from the Actions tab; Fern needs its CLI and Docker, and Stripe's OpenAPI Generator SDK is 67 MB of PHP, so those run on one machine and their raw results are committed in [`competitors/results/`](competitors/results/).
 
