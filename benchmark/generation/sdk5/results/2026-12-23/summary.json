@@ -1,0 +1,30 @@
+{
+  "routes": 3989,
+  "additional": [
+    "POST /{projectKey}/in-store/key={storeKey}/products/key={productKey}/product-tailoring/images",
+    "POST /{projectKey}/in-store/key={storeKey}/products/{productID}/product-tailoring/images",
+    "POST /{projectKey}/product-projections/search",
+    "POST /{projectKey}/products/{ID}/images",
+    "POST /{projectKey}/variants/{ID}/images"
+  ],
+  "totals": {
+    "v4": {
+      "elapsed_s": 346.584696,
+      "cpu_s": 344.53000000000003,
+      "rss_kib": 244836,
+      "bytes": 43159092,
+      "src_bytes": 43149229,
+      "files": 28064,
+      "found": 3984
+    },
+    "v5": {
+      "elapsed_s": 4.10444,
+      "cpu_s": 3.685,
+      "rss_kib": 147458.0,
+      "bytes": 18199279.0,
+      "src_bytes": 18169191.0,
+      "files": 26889.0,
+      "found": 3989.0
+    }
+  }
+}

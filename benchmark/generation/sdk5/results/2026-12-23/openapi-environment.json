@@ -1,0 +1,18 @@
+{
+  "benchmark_revision": "3327b8eaca6cded395d5fbc6bf1e3110ba08cbc3",
+  "source": {
+    "v5_src_sha256": "cc2e6c29f28b2369bdccab70cf58774188fed15da9afd36a2958f8b0ef4b31d8",
+    "v5_bin_sha256": "bf2fbe20ef51266355678bed0d8b935644663ef509641c16ff0824a029a22bbe"
+  },
+  "php": "PHP 8.5.13 (cli) (built: Nov 19 2026 14:29:50) (NTS)",
+  "java": [
+    "openjdk version \"17.0.21.1\" 2026-11-17",
+    "OpenJDK Runtime Environment (build 17.0.21.1+2-alpine-r0)",
+    "OpenJDK 64-Bit Server VM (build 17.0.21.1+2-alpine-r0, mixed mode, sharing)"
+  ],
+  "jar_sha256": "1760050094997b9cc790cc1350be095f15da8c08a996b184d3eadc4ccda5e35e",
+  "fixtures": {
+    "benchmark/fixtures/accounts-openapi30.json": "9138027bf4960cf51581ce2dd5817c20a0967b9eef3276a6aa5c83ad1b99e7ad",
+    "benchmark/fixtures/catalog-openapi30.json": "7c838e90fd0e343dff0ee8c00c2c12e7a87cc4e40b1bf8a2579a649e685ad40f"
+  }
+}

@@ -1,0 +1,5 @@
+Casafari OK: public JSON login, bearer, coordinates, nested typed list and postal code.
+commercetools OK: four uploads with JPEG, PNG and GIF. Pre-encoded form preserved.
+commercetools OK: scoped identity accepted and incorrect identity blocked before sending.
+Stripe OK: indexed expand[] values.
+Stripe OK: nested tax rates on a subscription.

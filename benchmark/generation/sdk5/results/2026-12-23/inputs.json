@@ -1,0 +1,237 @@
+{
+  "aplazame-sdk": {
+    "namespace": "AplazameSDK",
+    "package": "sdk-generator/aplazame-sdk",
+    "flags": [],
+    "source": "aplazame.json",
+    "inputs_sha256": "75cde0478884342c577349fc01dd3c1d21e8a114f51041ba7e92cde8dcd59a89",
+    "operations": 23,
+    "commit": "27adf896c895d6815e033f482e049530af358099"
+  },
+  "casafari-sdk": {
+    "namespace": "CasafariSDK",
+    "package": "sdk-generator/casafari-sdk",
+    "flags": [
+      "--validate-formats"
+    ],
+    "source": "openapi.json",
+    "inputs_sha256": "0ba3c66534d8abb64bb99a7650b188f6a804c198bfe8396d69902e522ec9dcb7",
+    "operations": 46,
+    "commit": "ffe1f208c09f51bd450e9372bd2244e0ca8755f6"
+  },
+  "catastro-sdk": {
+    "namespace": "CatastroSDK",
+    "package": "sdk-generator/catastro-sdk",
+    "flags": [],
+    "source": "openapi.json",
+    "inputs_sha256": "dd71038b9458906710690c8b67616a3cc498a7408a2a4bafbb9b7707258462c1",
+    "operations": 16,
+    "commit": "d5ee81d6775b0971c98ac94b5536eb03f43052f8"
+  },
+  "commercetools-sdk": {
+    "namespace": "CommercetoolsSDK",
+    "package": "sdk-generator/commercetools-sdk",
+    "flags": [
+      "--skip-unsupported"
+    ],
+    "source": "api.tar",
+    "inputs_sha256": "39eaddec630e4fe065438978b9e60e5a6ecf3028ea4de82e49d409dad74eab63",
+    "operations": 829,
+    "commit": "48ae28b18060737aa065ad5bc28887cec5dc2956",
+    "external": "d77630ebeffc5fce15e4629c72deb3fbe6f80803",
+    "source_archive_sha256": "c6c9809601acbd02648e1c4c29c8266d260c7ef6c5f2bbf3fa67b60a674bfada"
+  },
+  "deepl-sdk": {
+    "namespace": "DeepLSDK",
+    "package": "sdk-generator/deepl-sdk",
+    "flags": [],
+    "source": "deepl-openapi.yaml",
+    "inputs_sha256": "90a56141559e41f8172e55b936f61303c518b5175021bee2023b4b6a7961adeb",
+    "operations": 66,
+    "commit": "dc7bfa59c543d69ee6845113b5e9f4b69367ebe4"
+  },
+  "dog-ceo-sdk": {
+    "namespace": "DogCeoSDK",
+    "package": "sdk-generator/dog-ceo-sdk",
+    "flags": [],
+    "source": "dog-ceo.har",
+    "inputs_sha256": "d5c75f49cab8582a86bdf9cc58aaa63d0029e878725b468b5f08a1718f35aa16",
+    "operations": 11,
+    "commit": "00481fea9031e54e7a3e1348a64769d8b18e97fb"
+  },
+  "elife-sdk": {
+    "namespace": "ElifeSDK",
+    "package": "sdk-generator/elife-sdk",
+    "flags": [],
+    "source": "api.raml",
+    "inputs_sha256": "ca0338e99815833a286703120c0f67347599431dab351d71971ce4766d39c21d",
+    "operations": 48,
+    "commit": "a5905fc32126f7f6609f93ffad433360e64861c8"
+  },
+  "floorfy-sdk": {
+    "namespace": "FloorfySDK",
+    "package": "sdk-generator/floorfy-sdk",
+    "flags": [],
+    "source": "floorfy.json",
+    "inputs_sha256": "c7912e85e159a7287dbdc6ccd892ffd811b3f0840655b20c18a2e91315eee659",
+    "operations": 26,
+    "commit": "3ec813665c1a5332e76d01cff5db1936a14c41f6"
+  },
+  "frankfurter-sdk": {
+    "namespace": "FrankfurterSDK",
+    "package": "sdk-generator/frankfurter-sdk",
+    "flags": [],
+    "source": "frankfurter.json",
+    "inputs_sha256": "c79b697451f6da11fd876f4b0be944950ecd5b3635af760217ff02f859016e8e",
+    "operations": 5,
+    "commit": "8f5cfe73dbf54d057d3fddf23eedb841be9600e3"
+  },
+  "gocardless-sdk": {
+    "namespace": "GoCardlessSDK",
+    "package": "sdk-generator/gocardless-sdk",
+    "flags": [],
+    "source": "gocardless.json",
+    "inputs_sha256": "d36aa22c7171ff322631197bb43c36b9b135e312c118028f625ca27e1b428d40",
+    "operations": 139,
+    "commit": "de4195e081c461b6ba7a17d31deeb41da681e89f"
+  },
+  "infobip-sdk": {
+    "namespace": "InfobipSDK",
+    "package": "sdk-generator/infobip-sdk",
+    "flags": [],
+    "source": "infobip.json",
+    "inputs_sha256": "9e61e7aa1c6b2ffc05425666b9e5aeaaa70dab00d85fed10db8bf57cc039ae23",
+    "operations": 1001,
+    "commit": "d1657a1d9e327dbfc85164f966d4761d9a27cd18"
+  },
+  "mailjet-sdk": {
+    "namespace": "MailjetSDK",
+    "package": "sdk-generator/mailjet-sdk",
+    "flags": [],
+    "source": "mailjet.yaml",
+    "inputs_sha256": "a194dc9070b670d3fa92de5a0d03d58c3c3bd5e20faa9276d4b693dedd27ef12",
+    "operations": 151,
+    "commit": "6769aa9bc4c1e55629a707fc2f10deb3b15b8eee"
+  },
+  "marketo-sdk": {
+    "namespace": "MarketoSDK",
+    "package": "sdk-generator/marketo-sdk",
+    "flags": [],
+    "source": "marketo.json",
+    "inputs_sha256": "0ba2cf1f7b9b1dfd349be2791ad882e7741f49e14ae098d36723e15faae9eeea",
+    "operations": 381,
+    "commit": "2f8fd4d364b0b0ee55d6f55a8ff5297781eed508"
+  },
+  "mollie-sdk": {
+    "namespace": "MollieSDK",
+    "package": "sdk-generator/mollie-sdk",
+    "flags": [],
+    "source": "mollie.json",
+    "inputs_sha256": "f29a5318cae9ec96dcff8dc3940d0e8f7f5c5bb9fa5a520d829957f30e087e82",
+    "operations": 61,
+    "commit": "707e71940e36688743dd27fef36f8410d9d86082",
+    "external": "d399ad28bfb83583c1d7edff8a700335da8348d4",
+    "source_archive_sha256": "bd1ecb077b3a67b7db68ea817a11a81e4106217402eab08792aa21084061f050"
+  },
+  "nager-date-sdk": {
+    "namespace": "NagerDateSDK",
+    "package": "sdk-generator/nager-date-sdk",
+    "flags": [],
+    "source": "nager-date.json",
+    "inputs_sha256": "969c4e8f61e90c5754159ff71684c3ca0173ca2c7a71e156d3a133869a76290b",
+    "operations": 6,
+    "commit": "b144adc6951697caaa8f65bcb5cf25c58709173d"
+  },
+  "neutrinoapi-sdk": {
+    "namespace": "NeutrinoAPISDK",
+    "package": "sdk-generator/neutrinoapi-sdk",
+    "flags": [],
+    "source": "neutrino.json",
+    "inputs_sha256": "bdca04057b5e639d72b7afcc99f3816ab41350b00b82bc956e8d19d2c547a320",
+    "operations": 27,
+    "commit": "8d07219ab8343773f0f46740158a024dcc0dade8"
+  },
+  "restb-sdk": {
+    "namespace": "RestbSDK",
+    "package": "sdk-generator/restb-sdk",
+    "flags": [],
+    "source": "restb.json",
+    "inputs_sha256": "d0c7155c061d90ac31fabaa4a46f9215354983ba967fd2a4e56263681cd1e056",
+    "operations": 4,
+    "commit": "8032ef422f20960bba3f535afb2f27eb66ab66e6"
+  },
+  "rick-and-morty-sdk": {
+    "namespace": "RickAndMortySDK",
+    "package": "sdk-generator/rick-and-morty-sdk",
+    "flags": [],
+    "source": "rick.postman_collection.json",
+    "inputs_sha256": "d80c6e1f89d29dc44ce05f52c0adc9d7c66f2887bee66193a5447128bd4d4d27",
+    "operations": 8,
+    "commit": "9f0cf72a6b433a716613ed01e77084ede429be75",
+    "external": "452f93ae87e1e8cf403f4f2329c7649cd7c78d71",
+    "source_archive_sha256": "cd99fc40bfe74c193d59509cc281f19fe45b98e91ceead07d4ebe5b37616b376"
+  },
+  "sendbird-sdk": {
+    "namespace": "SendbirdSDK",
+    "package": "sdk-generator/sendbird-sdk",
+    "flags": [],
+    "source": "sendbird-openapi.yaml",
+    "inputs_sha256": "ea71c4c79dba6330c21b4d55cec834b747da75d8ae16c3f4246972fbb6b4691f",
+    "operations": 92,
+    "commit": "5165e295e18aa80284b61fd830ad7525e5d2c3ca"
+  },
+  "sendgrid-sdk": {
+    "namespace": "SendGridSDK",
+    "package": "sdk-generator/sendgrid-sdk",
+    "flags": [],
+    "source": "sendgrid.json",
+    "inputs_sha256": "99ba8217536642417138b9b76aed7ffb47aec06520c4aaaaff3ea4234b9f7432",
+    "operations": 391,
+    "commit": "d402bf28a7bb19b2c33200066146ef2ed871627f"
+  },
+  "spaceflight-news-sdk": {
+    "namespace": "SpaceflightNewsSDK",
+    "package": "sdk-generator/spaceflight-news-sdk",
+    "flags": [],
+    "source": "spaceflight-news.json",
+    "inputs_sha256": "b10e4c142cb991fffed1b136e59c222834e4298451eaa071603807e0f2e22d1a",
+    "operations": 7,
+    "commit": "a8dc66de81ec2662232a57c70538d06a02a67d2c"
+  },
+  "stripe-sdk": {
+    "namespace": "StripeSDK",
+    "package": "sdk-generator/stripe-sdk",
+    "flags": [],
+    "source": "stripe-spec3.json",
+    "inputs_sha256": "f640dcf388d8070611f20c54ff1bf1b7ac62b5e9d1870348a0a628e32f23080a",
+    "operations": 612,
+    "commit": "11a62f5c3b77759fd9ca5419379cf50fcbc46761"
+  },
+  "themealdb-sdk": {
+    "namespace": "TheMealDbSDK",
+    "package": "sdk-generator/themealdb-sdk",
+    "flags": [],
+    "source": "themealdb.har",
+    "inputs_sha256": "323baabb346b6455013984ba3c9e620f94ec76c533c5cd672ea7529a155a2277",
+    "operations": 6,
+    "commit": "d391ddc73601718dc2b08d53f71b1c0a7a04d810"
+  },
+  "trustpilot-sdk": {
+    "namespace": "TrustpilotSDK",
+    "package": "sdk-generator/trustpilot-sdk",
+    "flags": [],
+    "source": "openapi.json",
+    "inputs_sha256": "1fe29b2b3d6bb157cb37837c2578b04a3ab5eee12c28fcd2430e02b66934b74d",
+    "operations": 11,
+    "commit": "e242b0fcefa19c31e0c97b8dbd247478aaeadba6"
+  },
+  "uda-sdk": {
+    "namespace": "UdaSDK",
+    "package": "sdk-generator/uda-sdk",
+    "flags": [],
+    "source": "uda-pulse-api.json",
+    "inputs_sha256": "e69b45b19f8f5315f770ee27398e0177598f48ecac27c8ac5799d36598cf066a",
+    "operations": 17,
+    "commit": "7c77d6441bc1c94c44167a5959124e85a3fb73f0"
+  }
+}

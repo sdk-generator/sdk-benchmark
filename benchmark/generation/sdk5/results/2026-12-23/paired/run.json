@@ -1,0 +1,24 @@
+{
+  "arguments": {
+    "label": "finalcodepairs",
+    "version": "both",
+    "repeat": 6,
+    "only": [
+      "frankfurter-sdk",
+      "casafari-sdk",
+      "elife-sdk"
+    ],
+    "save": [
+      "frankfurter-sdk",
+      "casafari-sdk"
+    ]
+  },
+  "v5_src_sha256": "cc2e6c29f28b2369bdccab70cf58774188fed15da9afd36a2958f8b0ef4b31d8",
+  "v5_bin_sha256": "bf2fbe20ef51266355678bed0d8b935644663ef509641c16ff0824a029a22bbe",
+  "php": "PHP 8.5.13 (cli) (built: Nov 19 2026 14:29:50) (NTS)\nCopyright (c) The PHP Group\nBuilt by https://github.com/docker-library/php\nZend Engine v4.5.13, Copyright (c) Zend Technologies\n    with Zend OPcache v8.5.13, Copyright (c), by Zend Technologies\n",
+  "affinity": [
+    10,
+    11
+  ],
+  "cpu": "model name\t: Intel(R) Core(TM) Ultra 9 275HX"
+}
