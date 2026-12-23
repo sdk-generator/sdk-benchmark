@@ -1,0 +1,22 @@
+﻿case,measure,unit,n,v4_median,v4_q1,v4_q3,v5_median,v5_q1,v5_q3,paired_pct,v5_lower
+casafari-sdk,elapsed_s,seconds,6,2.891,2.8873,2.8977,0.0697,0.0693,0.0711,-97.58,6
+casafari-sdk,cpu_s,CPU seconds,6,2.875,2.855,2.88,0.055,0.05,0.06,-98.095,6
+casafari-sdk,rss_kib,RSS KiB,6,50726.0,50665.0,50808.0,37702.0,37622.0,37848.0,-25.613,6
+casafari-sdk,bytes,package bytes,6,992958.0,992958.0,992958.0,384214.0,384214.0,384214.0,-61.306,6
+casafari-sdk,src_bytes,src bytes,6,992564.0,992564.0,992564.0,382950.0,382950.0,382950.0,-61.418,6
+casafari-sdk,files,PHP files,6,568.0,568.0,568.0,698.0,698.0,698.0,22.887,0
+casafari-sdk,found,operations,6,46.0,46.0,46.0,46.0,46.0,46.0,0.0,0
+elife-sdk,elapsed_s,seconds,6,4.6987,4.6886,4.7042,0.1914,0.1888,0.1924,-95.948,6
+elife-sdk,cpu_s,CPU seconds,6,4.63,4.6225,4.63,0.17,0.1625,0.17,-96.348,6
+elife-sdk,rss_kib,RSS KiB,6,59698.0,59581.0,59806.0,54432.0,54408.0,54483.0,-8.827,6
+elife-sdk,bytes,package bytes,6,1610665.0,1610665.0,1610665.0,503517.0,503517.0,503517.0,-68.739,6
+elife-sdk,src_bytes,src bytes,6,1610277.0,1610277.0,1610277.0,502290.0,502290.0,502290.0,-68.807,6
+elife-sdk,files,PHP files,6,913.0,913.0,913.0,790.0,790.0,790.0,-13.472,6
+elife-sdk,found,operations,6,48.0,48.0,48.0,48.0,48.0,48.0,0.0,0
+frankfurter-sdk,elapsed_s,seconds,6,0.2008,0.1991,0.2026,0.0318,0.0317,0.0319,-84.211,6
+frankfurter-sdk,cpu_s,CPU seconds,6,0.185,0.18,0.19,0.02,0.02,0.02,-89.181,6
+frankfurter-sdk,rss_kib,RSS KiB,6,43436.0,43323.0,43531.0,31564.0,31414.0,31645.0,-27.283,6
+frankfurter-sdk,bytes,package bytes,6,26405.0,26405.0,26405.0,10690.0,10690.0,10690.0,-59.515,6
+frankfurter-sdk,src_bytes,src bytes,6,26005.0,26005.0,26005.0,9564.0,9564.0,9564.0,-63.222,6
+frankfurter-sdk,files,PHP files,6,26.0,26.0,26.0,20.0,20.0,20.0,-23.077,6
+frankfurter-sdk,found,operations,6,5.0,5.0,5.0,5.0,5.0,5.0,0.0,0

@@ -1,0 +1,20 @@
+{
+  "arguments": {
+    "label": "base",
+    "version": "v4",
+    "repeat": 1,
+    "check_twice": false,
+    "only": [],
+    "save": [
+      "frankfurter-sdk",
+      "casafari-sdk"
+    ]
+  },
+  "php": "PHP 8.5.13 (cli) (built: Nov 19 2026 14:29:50) (NTS)\nCopyright (c) The PHP Group\nBuilt by https://github.com/docker-library/php\nZend Engine v4.5.13, Copyright (c) Zend Technologies\n    with Zend OPcache v8.5.13, Copyright (c), by Zend Technologies\n",
+  "affinity": [
+    8,
+    9
+  ],
+  "cpu": "model name\t: Intel(R) Core(TM) Ultra 9 275HX",
+  "v4_revision": "ef11bce32655497d3b58dd112eb067de2f962f0d"
+}

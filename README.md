@@ -5,14 +5,15 @@ Benchmark scripts, workflows, contracts, raw samples and reproduction notes for 
 | Suite | Start here |
 | --- | --- |
 | Stripe, published packages versus the integrated candidate | [Reproduction](benchmark/inputs/stripe-integration/README.md) · [Results and raw samples](benchmark/inputs/results/2026-12-10-stripe-integration/REPORT.md) |
-| Generator time, peak RSS and generated size | [Local run](#generator-comparison) · [GitHub Actions](https://github.com/sdk-generator/sdk-benchmark/actions/workflows/compare-openapi-generator.yml) |
-| PokeAPI and Stripe versus OpenAPI Generator and Fern, plus historical reports | [Benchmark catalog](benchmark/README.md) |
+| Generator 4.0.0 versus Generator 5 on 25 SDKs | [Reproduction](benchmark/generation/sdk5/README.md) · [Results and raw samples](benchmark/generation/sdk5/results/2026-12-23/REPORT.md) |
+| Generator 5 versus OpenAPI Generator 7.26.0 on Accounts and Catalog | [Results](benchmark/generation/sdk5/results/2026-12-23/REPORT.md#openapi-generator-7260) · [Local run](#generator-comparison) · [GitHub Actions](https://github.com/sdk-generator/sdk-benchmark/actions/workflows/compare-openapi-generator.yml) |
+| Historical commercial replay from 11 December 2026 and earlier comparisons | [Benchmark catalog](benchmark/README.md) |
 | Runtime warm, cold, real-contract and profiling experiments | [Runtime benchmarks](runtime/README.md) |
 | Typed-array construction, mutation, sorting and memory | [Typed-array benchmark](typed-array/README.md) |
 
 ## Generator comparison
 
-Use PHP 8.4 with intl, Composer, Java 17, Python 3 and GNU time in Bash. Prepare an existing generator checkout at the branch, tag or commit you want to measure.
+Use PHP 8.4 with intl, Composer, Java 17, Python 3 and GNU time in Bash. Prepare an existing generator checkout at the branch, tag or commit you want to measure. For the Generator 5 run, select its source revision explicitly. The workflow input defaults to an older tag.
 
 ~~~bash
 export SDK_GENERATOR_CHECKOUT=/path/to/sdk-generator

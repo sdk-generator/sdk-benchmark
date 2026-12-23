@@ -1,0 +1,13 @@
+api,implementation,trial,wall_seconds,user_seconds,sys_seconds,peak_rss_kib,php_files,php_source_bytes,php_source_lines,package_total_bytes,composer_require_count
+accounts,ours,1,0.02,0.01,0.01,30048,8,3561,144,4680,3
+accounts,openapi,1,1.44,1.41,0.22,140072,10,117570,4238,126329,5
+catalog,ours,1,0.02,0.01,0.00,30160,8,3749,152,4876,3
+catalog,openapi,1,1.43,1.38,0.22,141868,10,120177,4339,128956,5
+accounts,openapi,2,1.44,1.45,0.16,141428,10,117570,4238,126329,5
+accounts,ours,2,0.02,0.01,0.01,30096,8,3561,144,4680,3
+catalog,openapi,2,1.45,1.41,0.21,141540,10,120177,4339,128956,5
+catalog,ours,2,0.02,0.02,0.00,29916,8,3749,152,4876,3
+accounts,ours,3,0.02,0.02,0.00,30216,8,3561,144,4680,3
+accounts,openapi,3,1.42,1.36,0.19,141720,10,117570,4238,126329,5
+catalog,ours,3,0.02,0.02,0.00,30260,8,3749,152,4876,3
+catalog,openapi,3,1.40,1.32,0.21,128404,10,120177,4339,128956,5

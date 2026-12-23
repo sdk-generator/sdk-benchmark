@@ -2,7 +2,13 @@
 
 Generator comparisons and historical measurements. See the [suite index](../README.md) for all components. The table links to the reports and samples for each scenario. Update the product summaries that cite a result when you publish a new run.
 
-## Commercial rerun, 2026-12-11
+## SDK Generator 5 on 25 SDKs, 2026-12-23
+
+The [results and raw samples](generation/sdk5/results/2026-12-23/REPORT.md) cover contract generation, cold and warm Frankfurter calls, alternating accounts and a separate comparison against OpenAPI Generator 7.26.0. Follow the [Generator 5 recipe](generation/sdk5/README.md) to compare the 4.0.0 tag against the Generator 5 source checkout.
+
+## Historical commercial rerun, 2026-12-11
+
+Use the original generator and runtime revisions for this replay. Its call adapters depend on the older client and resource APIs.
 
 [Results, raw samples and reproducible commands](commercial/results/2026-12-11/REPORT.md) for Stripe, Casafari, PokeAPI, Wikimedia and met.no, with OpenAPI Generator 7.26.0 and Fern PHP 2.31.5 where applicable. The report includes small-API startup, generation cost and the measured changes against our published packages.
 

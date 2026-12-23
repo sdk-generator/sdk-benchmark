@@ -1,0 +1,33 @@
+{
+  "contracts": {
+    "aplazame-sdk": "9a9c260c5579469238239abea1795a0df6bcc7aebdca383addc363d8ab90412e",
+    "casafari-sdk": "12c579fd89cfdeac30fb3639103a065f4927474fc913cf63d0f434ca5bb45bef",
+    "catastro-sdk": "c8f177dc2a1efe6e9b40624978bb594af9620646701a7d3cb000f93bdcb46535",
+    "commercetools-sdk": "3bcf26ee22b268fe1bd3b82c45000dd69ea87b4ede7dfc0ef4eaecc68ed078fc",
+    "deepl-sdk": "e62d90233d080397c89c32abbf7b1e83afcda11c36536e6ebebf74aff5146d9b",
+    "dog-ceo-sdk": "85dca00394de47e8a955cc946632cf8e5647166f45998e0a0bf9f9056e6009f6",
+    "elife-sdk": "f1dce73e6448ea76a69cd86e200b9f06033a636052ccc7ca157fbbf6b6885285",
+    "floorfy-sdk": "14ea29e1acc319b013f6106b36c56c518206f1c9dc599acfc9a30704f1de6b15",
+    "frankfurter-sdk": "322a094ef4037a5ea9a3db624425ab3415d44f6d7f7315d0692f024dc0490059",
+    "gocardless-sdk": "691989cc35d8f499aedab0c8dd2391ddd037865beddb8004178acb95eed323be",
+    "infobip-sdk": "a87fb36b3f28d8fd65e97e35850d522316716f78ee7c4a4f6be6381707b3eb1b",
+    "mailjet-sdk": "855c5023202825b6a6d6a6ea226d50a1ff6659bbbcde4b62458421b0fe086439",
+    "marketo-sdk": "f40f6231164f03df3b2119ab1d9aa4e1bf466c1e22527541b07a25c2ff147ba4",
+    "mollie-sdk": "1e86ae5b88a594eda9f09d76088186802ac01bef0fb02da8db01cfe6903325fe",
+    "nager-date-sdk": "5d41d9fce8ab765ca537a8d309c963842925147866498fc946d2d0d700f11fea",
+    "neutrinoapi-sdk": "50a5ac6436a56d20323dc8b426a8a4901d1ff1cdb0da7d7b502527f40234cb34",
+    "restb-sdk": "809aa6204b9d691eeb9acf84a919f04dd0d68d092d2fe9617e4e06162781dce1",
+    "rick-and-morty-sdk": "4c31d8089564a23e699d192324179d15b9b203ff378b77e9c80ba66386bb6f5e",
+    "sendbird-sdk": "3fe161781d4d5e316d6f7af098ce9b3698803f573396dda9e3868b79d1be6fbf",
+    "sendgrid-sdk": "1000db2b483321896c680c5fe681a08dced10317401784ae03d391fca61d383b",
+    "spaceflight-news-sdk": "956d97ed7629c84445914f5e010e29748640eceb350b0ab4ce14faa8799ca2c3",
+    "stripe-sdk": "cbfcd3b20a7b39666657283d9378cd8eb092b5fa9207b884df1fceb3a6a3847d",
+    "themealdb-sdk": "3f11248c8dfa73f97643893c4230d9e29b08da4d69a1afde6b661e08b4372ebb",
+    "trustpilot-sdk": "3646fa72cecefd57336601e5d8be16c17b7cfee76e4115b832121774e809fd23",
+    "uda-sdk": "6e9c7d08acd80793d04b1d7b5d4555b2a6bdabf601f4a378b1119bb31c4062ee"
+  },
+  "generator": {
+    "bin": "bf2fbe20ef51266355678bed0d8b935644663ef509641c16ff0824a029a22bbe",
+    "src": "1c1b23cf6be6f6772a5df27345bf14298b4b699a4c5783544470b6a67b20fb71"
+  }
+}
