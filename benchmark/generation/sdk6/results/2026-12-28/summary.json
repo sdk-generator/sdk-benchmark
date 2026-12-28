@@ -1,0 +1,13 @@
+{
+  "operations": 3989,
+  "php_files": 27607,
+  "bytes": 16674962,
+  "packages": 25,
+  "total_runs": 125,
+  "deterministic": 25,
+  "median_block_ms": 7520.714,
+  "min_block_ms": 7148.548,
+  "max_block_ms": 8491.988,
+  "median_block_cpu_ms": 7478.864,
+  "max_process_rss_kib": 151664
+}

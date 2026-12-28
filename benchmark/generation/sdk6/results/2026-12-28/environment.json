@@ -1,0 +1,43 @@
+{
+  "version": "6.0.0",
+  "cli": [
+    "php",
+    "-d",
+    "memory_limit=2G",
+    "-d",
+    "opcache.enable_cli=0",
+    "-d",
+    "opcache.jit=disable"
+  ],
+  "php": "PHP 8.5.13 (cli) (built: Nov 19 2026 14:29:50) (NTS)",
+  "affinity": [
+    10,
+    11
+  ],
+  "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+  "runs": 5,
+  "method": "Elapsed for one CLI process including PHP startup, parse, render, syntax checks and directory rename. Linux local container storage. No Composer installation, contract staging, verification, live calls or cleanup inside timers. GNU time provides peak RSS. os.wait4 measures user and system CPU time. Alternating order across blocks.",
+  "normalized_source": {
+    "src": "1ed47502d58c88695c3fb74cd1b306d56b12801058fc111f9a2bf1eb33089354",
+    "bin": "bf2fbe20ef51266355678bed0d8b935644663ef509641c16ff0824a029a22bbe"
+  },
+  "source_sha256": {
+    "src": "93cbcce2be00fe4726424b72810491fcbafa3d8cc863e28c3e658a912ea4072c",
+    "bin": "a3e8b4de5cc390b27b3aa91139f28e92bcb74e77593b3ac89fa2c13decb31f9f"
+  },
+  "production_dependencies": {
+    "guzzlehttp/psr7": "2.13.8",
+    "opis/json-schema": "2.6.3",
+    "opis/string": "2.2.0",
+    "opis/uri": "1.2.0",
+    "psr/http-client": "1.0.3",
+    "psr/http-factory": "1.1.0",
+    "psr/http-message": "2.0",
+    "ralouphie/getallheaders": "3.0.3",
+    "sdk-generator/sdk-client": "v0.2.0",
+    "symfony/deprecation-contracts": "v3.8.1",
+    "symfony/polyfill-ctype": "v1.37.0",
+    "symfony/polyfill-php80": "v1.43.0",
+    "symfony/yaml": "v8.2.2"
+  }
+}
