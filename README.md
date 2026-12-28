@@ -5,6 +5,7 @@ Benchmark scripts, workflows, contracts, raw samples and reproduction notes for 
 | Suite | Start here |
 | --- | --- |
 | Stripe, published packages versus the integrated candidate | [Reproduction](benchmark/inputs/stripe-integration/README.md) · [Results and raw samples](benchmark/inputs/results/2026-12-10-stripe-integration/REPORT.md) |
+| Generator 6.0.0 on 25 SDKs | [Reproduction](benchmark/generation/sdk6/README.md) · [Results and raw samples](benchmark/generation/sdk6/results/2026-12-28/REPORT.md) |
 | Generator 4.0.0 versus Generator 5 on 25 SDKs | [Reproduction](benchmark/generation/sdk5/README.md) · [Results and raw samples](benchmark/generation/sdk5/results/2026-12-23/REPORT.md) |
 | Generator 5 versus OpenAPI Generator 7.26.0 on Accounts and Catalog | [Results](benchmark/generation/sdk5/results/2026-12-23/REPORT.md#openapi-generator-7260) · [Local run](#generator-comparison) · [GitHub Actions](https://github.com/sdk-generator/sdk-benchmark/actions/workflows/compare-openapi-generator.yml) |
 | Historical commercial replay from 11 December 2026 and earlier comparisons | [Benchmark catalog](benchmark/README.md) |

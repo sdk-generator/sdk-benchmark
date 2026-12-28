@@ -2,6 +2,10 @@
 
 Generator comparisons and historical measurements. See the [suite index](../README.md) for all components. The table links to the reports and samples for each scenario. Update the product summaries that cite a result when you publish a new run.
 
+## SDK Generator 6.0.0 on 25 SDKs, 2026-12-28
+
+[Five full passes](generation/sdk6/results/2026-12-28/REPORT.md) measured generation time, CPU time and peak resident memory for 25 SDKs. All 3,989 expected operations were present and all five runs per SDK produced identical files. Follow the [Generator 6 recipe](generation/sdk6/README.md) to reproduce the measurements offline.
+
 ## SDK Generator 5 on 25 SDKs, 2026-12-23
 
 The [results and raw samples](generation/sdk5/results/2026-12-23/REPORT.md) cover contract generation, cold and warm Frankfurter calls, alternating accounts and a separate comparison against OpenAPI Generator 7.26.0. Follow the [Generator 5 recipe](generation/sdk5/README.md) to compare the 4.0.0 tag against the Generator 5 source checkout.
